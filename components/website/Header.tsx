@@ -8,16 +8,7 @@ import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 
 import FullLogo from "./FullLogo";
 import LanguageSwitcher from "./LanguageSwitcher";
-
-const navigation = [
-  { href: "/", key: "home" },
-  { href: "/about", key: "about" },
-  { href: "/accommodations", key: "accommodations" },
-  { href: "/experience", key: "experience" },
-  // { href: "/gallery", key: "gallery" },
-  { href: "/contact", key: "contact" },
-  // { href: "/faqs", key: "faqs" },
-] as const;
+import { navigation } from "@/lib/data";
 
 const Header = () => {
   const nav = useTranslations("Navigation");

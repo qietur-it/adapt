@@ -8,26 +8,26 @@ import Scroll,{
 
 import { useTranslations } from "next-intl";
 
-const LegalNotice = () => {
-  const legal = useTranslations("LegalNotice");
+const TermsOfUse = () => {
+  const site = useTranslations("TermsOfUse");
   const footer = useTranslations("Footer");
 
   const scrollData: ScrollData = {
-      lastUpdateLabel: legal("lastUpdateLabel"),
-      lastUpdate: legal("lastUpdate"),
-      sections: legal.raw("sections") as ScrollData["sections"],
+      lastUpdateLabel: site("lastUpdateLabel"),
+      lastUpdate: site("lastUpdate"),
+      sections: site.raw("sections") as ScrollData["sections"],
   };
 
   return <div className="">
-    <Highlight title={legal("title")} position="top"/>
+    <Highlight title={site("title")} image={"url('/wide_image_2.png')"} position="left"/>
 
     <Scroll
       data={scrollData}
       followLabel={footer("follow")}
     />
 
-    <Reachout title={legal("contact-title")} text={legal("contact-text")} />
+    <Reachout title={site("contact-title")} text={site("contact-text")} />
   </div>
 }
 
-export default LegalNotice;
+export default TermsOfUse;

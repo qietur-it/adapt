@@ -5,14 +5,14 @@ import { useTranslations } from "next-intl";
 import Wrapper from "@/components/website/Wrapper";
 import UnderConstruction from "@/components/website/UnderConstruction";
 
-const Careers = () => {
+const Downloads = () => {
   const t = useTranslations("Navigation");
 
   return <div className="">
     <section className="min-h-[20svh] flex items-end">
       <Wrapper>
         <h1 className="font-display text-5xl text-mangrove">
-          {t("careers")}
+          {t("downloads")}
         </h1>
       </Wrapper>
     </section>
@@ -21,4 +21,4 @@ const Careers = () => {
   </div>
 }
 
-export default Careers;
+export default Downloads;
