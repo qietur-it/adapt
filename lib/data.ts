@@ -132,9 +132,9 @@ export type SocialLinkType = (typeof socialLinks)[number];
 
 export const secondaryLinks = [
 	{ href: '/franchise-support', key: 'franchise-support' },
-    { href: '/join-franchise', key: 'join-franchise' },
-    { href: '/impact', key: 'impact' },
-    { href: '/leadership-team', key: 'leadership-team' },
+	{ href: '/join-franchise', key: 'join-franchise' },
+	{ href: '/impact', key: 'impact' },
+	{ href: '/leadership-team', key: 'leadership-team' },
 	{ href: '/downloads', key: 'downloads' },
 	{ href: '/faqs', key: 'faqs' },
 ] as const;
@@ -149,3 +149,12 @@ export const legalLinks = [
 ] as const;
 
 export type LegalLinkType = (typeof legalLinks)[number];
+
+export const inquiryTypes = [
+	'government',
+	'private',
+	'investor',
+	'other',
+] as const;
+
+export type InquiryType = (typeof inquiryTypes)[number];
