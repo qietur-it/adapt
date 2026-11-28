@@ -1,6 +1,7 @@
 
 "use client";
 
+import { navigation } from "@/lib/data";
 import { useState, useEffect } from "react";
 import { useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
@@ -8,7 +9,6 @@ import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 
 import FullLogo from "./FullLogo";
 import LanguageSwitcher from "./LanguageSwitcher";
-import { navigation } from "@/lib/data";
 
 const Header = () => {
   const nav = useTranslations("Navigation");
@@ -105,7 +105,7 @@ const Header = () => {
             <div className="md:flex items-center gap-4 hidden">
               <LanguageSwitcher />
 
-              <Link href="/accommodations" className="py-2 px-6 bg-primary text-linen border border-primary">{button("browse-rooms")}</Link>
+              <Link href="/contact" className="py-2 px-6 bg-primary text-linen border border-primary">{button("get-in-touch")}</Link>
             </div>
 
             {/* Mobile controls */}
@@ -242,7 +242,7 @@ const Header = () => {
                 transition={{ delay: 0.5 }}
                 className="mt-auto pt-12"
               >
-                <Link href="/accommodations" className="block text-center mb-5 py-2 px-6 bg-primary text-linen border border-primary">{button("browse-rooms")}</Link>
+                <Link href="/contact" className="block text-center mb-5 py-2 px-6 bg-primary text-linen border border-primary">{button("get-in-touch")}</Link>
 
                 <div className="mb-5 h-px bg-primary/15" />
 
