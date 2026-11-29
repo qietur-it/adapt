@@ -158,12 +158,59 @@
 	},
 	"About": {
 		"hero": {
-			"title": "About Us",
-			"description": "At Adapt Resorts, we believe every getaway should be more than just a change of scenery. It should be an opportunity to slow down, find inspiration, and create meaningful moments. Thoughtfully designed around comfort, connection, and discovery, our resort offers a welcoming escape where every detail is shaped to make your stay truly memorable."
+			"title": "About Adapt",
+			"description": "We help resort owners and governments build hospitality businesses that last."
 		},
 		"reconnect": {
-			"title": "A place carefully designed to help you reconnect",
-			"description": "Step away from the demands of everyday life and embrace a space where you can truly unwind. From thoughtfully curated spaces to peaceful surroundings, every element invites you to reconnect with yourself, the people you love, and the moments that matter most."
+			"title": "Where We Come From",
+			"description": "Adapt began in Abuja, Nigeria, with a simple belief: well-run resorts can drive jobs, tourism and local pride."
+		},
+		"standFor": {
+			"title": "What We Stand For",
+			"description": "Our purpose goes beyond building resorts. We are creating opportunities for professional hospitality ownership, sustainable business growth and meaningful community impact across Africa.",
+			"mission": {
+				"title": "Our Mission",
+				"description": "Our mission is to make professional resort ownership and operation accessible across Nigeria and Africa."
+			},
+			"vision": {
+				"title": "Our Vision",
+				"description": "Our vision is a network of Adapt resorts that deliver strong returns for owners and lasting value for host communities."
+			}
+		},
+		"meetTeam": {
+			"title": "Meet the Team",
+			"description": "Our leaders bring experience in hospitality operations, development, finance and public-private partnerships. Together, they combine practical industry knowledge with a shared commitment to building a stronger hospitality network across Africa.",
+			"button": "Meet the Leadership Team",
+			"fields": {
+				"hospitality": "Hospitality",
+				"operations": "Operations",
+				"strategy": "Strategy",
+				"development": "Development",
+				"partnerships": "Partnerships",
+				"finance": "Finance"
+			}
+		},
+		"howWeWork": {
+			"title": "How We Work",
+			"description": "Our approach is guided by four principles that shape how we build partnerships, operate our resorts and create lasting value.",
+			"principles": {
+				"partnership": {
+					"title": "Partnership",
+					"description": "We succeed when our partners succeed. We build relationships around shared goals, mutual trust and long-term value."
+				},
+				"consistency": {
+					"title": "Consistency",
+					"description": "Every Adapt resort meets the same clear standards, creating dependable operations and a recognisable guest experience."
+				},
+				"impact": {
+					"title": "Local Impact",
+					"description": "We hire, train and buy locally wherever we can, creating opportunities for people and businesses in the communities where we operate."
+				},
+				"integrity": {
+					"title": "Integrity",
+					"description": "We are open about costs, terms and results. Clear communication and accountability guide every partnership we build."
+				}
+			}
 		},
 		"experiences": {
 			"title": "Tens of experiences to enjoy alone or together",
