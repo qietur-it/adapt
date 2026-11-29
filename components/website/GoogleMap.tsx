@@ -21,9 +21,7 @@ const GoogleMap = () => {
       };
 
   // Replace this query with your resort's exact street address
-  const mapQuery = encodeURIComponent(
-    "Akwa Ibom State, Nigeria"
-  );
+  const mapQuery = encodeURIComponent('40 Lord Lugard Street, Asokoro, Abuja, Nigeria');
 
   const directionsUrl = `https://www.google.com/maps/search/?api=1&query=${mapQuery}`;
 
@@ -44,9 +42,9 @@ const GoogleMap = () => {
             {t("title")}
           </h2>
 
-          <p className="mt-6 max-w-lg text-sm leading-8 text-primary/65 md:text-base">
+          {/* <p className="mt-6 max-w-lg text-sm leading-8 text-primary/65 md:text-base">
             {t("description")}
-          </p>
+          </p> */}
         </motion.div>
 
         {/* Map and Location Details */}

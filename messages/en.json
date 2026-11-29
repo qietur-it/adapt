@@ -703,7 +703,7 @@
 		}
 	},
 	"Contact": {
-		"address": "No. 1234 Adapt Resort Avenue, British Street, Akwa Ibom State, Nigeria",
+		"address": "40 Lord Lugard Street, Asokoro, Abuja, Nigeria",
 		"tel": "+2348012345678",
 		"tel2": "+2348012345678",
 		"mail": "contact@adapt.com",
@@ -713,8 +713,7 @@
 		"map": {
 			"eyebrow": "Find Your Way to Us",
 			"title": "A Destination Worth Discovering",
-			"description": "Nestled in the beautiful surroundings of Akwa Ibom State, Nigeria, Adapt Resorts invites you to discover a destination where natural beauty and exceptional hospitality meet.",
-			"state": "Akwa Ibom State",
+			"state": "Abuja",
 			"country": "Nigeria, West Africa",
 			"directions": "Get Directions"
 		},

@@ -15,10 +15,12 @@ const initialForm = {
 	message: '',
 };
 
+const ease = [0.22, 1, 0.36, 1] as const;
+
 const ContactForm = () => {
 	const t = useTranslations('Contact');
 	const formT = useTranslations('Contact.form');
-	const shouldReduceMotion = useReducedMotion();
+	const shouldReduceMotion = useReducedMotion() ?? false;
 
 	const [status, setStatus] = useState<
 		'idle' | 'loading' | 'success' | 'error'
@@ -67,10 +69,10 @@ const ContactForm = () => {
 	};
 
 	const inputClass =
-		'w-full border-b border-primary/25 bg-transparent py-4 text-sm text-primary outline-none transition-colors duration-300 placeholder:text-primary/40 focus:border-primary';
+		'mt-2 w-full border border-primary/15 bg-linen px-4 py-3.5 text-sm text-primary outline-none transition placeholder:text-primary/35 focus:border-primary/60 focus:ring-2 focus:ring-primary/10';
 
 	const labelClass =
-		'mb-2 block text-[10px] uppercase tracking-[0.2em] text-primary/65';
+		'block text-[10px] uppercase tracking-[0.15em] text-primary/65';
 
 	const reveal = shouldReduceMotion
 		? {}
@@ -80,19 +82,17 @@ const ContactForm = () => {
 				viewport: { once: true, amount: 0.15 },
 				transition: {
 					duration: 0.8,
-					ease: [0.22, 1, 0.36, 1] as const,
+					ease,
 				},
 			};
 
 	return (
 		<section className='bg-linen py-20 md:py-28'>
-			<Wrapper className=''>
+			<Wrapper>
 				<div className='grid grid-cols-1 gap-14 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24'>
 					{/* Introduction */}
 					<motion.div {...reveal} className='flex flex-col'>
-						<p className='mb-5 text-xs uppercase tracking-[0.3em] text-primary/60'>
-							{formT('eyebrow')}
-						</p>
+						<span className='mb-8 block h-px w-10 bg-primary/50' />
 
 						<h2 className='max-w-md font-display text-4xl leading-tight text-primary sm:text-5xl md:text-6xl'>
 							{formT('title')}
@@ -103,7 +103,7 @@ const ContactForm = () => {
 						</p>
 
 						<div className='mt-12 border-t border-primary/20 pt-7'>
-							<p className='text-[10px] uppercase tracking-[0.25em] text-primary/50'>
+							<p className='text-[10px] uppercase tracking-[0.2em] text-primary/50'>
 								{formT('direct-contact')}
 							</p>
 
@@ -116,185 +116,220 @@ const ContactForm = () => {
 						</div>
 					</motion.div>
 
-					{/* Form */}
+					{/* Form panel */}
 					<motion.div {...reveal}>
-						<form
-							onSubmit={handleSubmit}
-							className='flex flex-col gap-9'
-						>
-							{/* Name and email */}
-							<div className='grid grid-cols-1 gap-8 sm:grid-cols-2'>
-								<div>
-									<label
-										htmlFor='name'
-										className={labelClass}
-									>
-										{formT('name')}
-									</label>
+						<div className='bg-shell p-6 sm:p-9 lg:p-10'>
+							<div className='mb-8 flex items-center justify-between border-b border-primary/15 pb-6'>
+								<p className='text-[10px] uppercase tracking-[0.18em] text-primary/55'>
+									{formT('eyebrow')}
+								</p>
 
-									<input
-										id='name'
-										name='name'
-										type='text'
-										placeholder={formT('name-placeholder')}
-										value={form.name}
-										onChange={handleChange}
-										className={inputClass}
-										autoComplete='name'
-										required
-									/>
-								</div>
-
-								<div>
-									<label
-										htmlFor='email'
-										className={labelClass}
-									>
-										{formT('email')}
-									</label>
-
-									<input
-										id='email'
-										name='email'
-										type='email'
-										placeholder={formT('email-placeholder')}
-										value={form.email}
-										onChange={handleChange}
-										className={inputClass}
-										autoComplete='email'
-										required
-									/>
-								</div>
+								<span className='h-px w-10 bg-primary/30' />
 							</div>
 
-							{/* Phone and inquiry */}
-							<div className='grid grid-cols-1 gap-8 sm:grid-cols-2'>
-								<div>
-									<label
-										htmlFor='phone'
-										className={labelClass}
-									>
-										{formT('phone')}
-									</label>
-
-									<input
-										id='phone'
-										name='phone'
-										type='tel'
-										placeholder={formT('phone-placeholder')}
-										value={form.phone}
-										onChange={handleChange}
-										className={inputClass}
-										autoComplete='tel'
-										required
-									/>
-								</div>
-
-								<div>
-									<label
-										htmlFor='inquiry'
-										className={labelClass}
-									>
-										{formT('inquiry')}
-									</label>
-
-									<select
-										id='inquiry'
-										name='inquiry'
-										value={form.inquiry}
-										onChange={handleChange}
-										className={`${inputClass} appearance-none`}
-										required
-									>
-										<option
-											value=''
-											disabled
-											className='bg-linen'
+							<form
+								onSubmit={handleSubmit}
+								className='flex flex-col gap-7'
+							>
+								{/* Name and email */}
+								<div className='grid grid-cols-1 gap-6 sm:grid-cols-2'>
+									<div>
+										<label
+											htmlFor='name'
+											className={labelClass}
 										>
-											{formT('inquiry-placeholder')}
-										</option>
+											{formT('name')}
+										</label>
 
-										{inquiryTypes.map((type) => (
-											<option
-												key={type}
-												value={type}
-												className='bg-linen'
-											>
-												{formT(`inquiry-types.${type}`)}
-											</option>
-										))}
-									</select>
+										<input
+											id='name'
+											name='name'
+											type='text'
+											placeholder={formT(
+												'name-placeholder',
+											)}
+											value={form.name}
+											onChange={handleChange}
+											className={inputClass}
+											autoComplete='name'
+											required
+										/>
+									</div>
+
+									<div>
+										<label
+											htmlFor='email'
+											className={labelClass}
+										>
+											{formT('email')}
+										</label>
+
+										<input
+											id='email'
+											name='email'
+											type='email'
+											placeholder={formT(
+												'email-placeholder',
+											)}
+											value={form.email}
+											onChange={handleChange}
+											className={inputClass}
+											autoComplete='email'
+											required
+										/>
+									</div>
 								</div>
-							</div>
 
-							{/* Message */}
-							<div>
-								<label htmlFor='message' className={labelClass}>
-									{formT('message')}
-								</label>
+								{/* Phone and inquiry */}
+								<div className='grid grid-cols-1 gap-6 sm:grid-cols-2'>
+									<div>
+										<label
+											htmlFor='phone'
+											className={labelClass}
+										>
+											{formT('phone')}
+										</label>
 
-								<textarea
-									id='message'
-									name='message'
-									rows={4}
-									placeholder={formT('message-placeholder')}
-									value={form.message}
-									onChange={handleChange}
-									className={`${inputClass} resize-none`}
-									required
-								/>
-							</div>
+										<input
+											id='phone'
+											name='phone'
+											type='tel'
+											placeholder={formT(
+												'phone-placeholder',
+											)}
+											value={form.phone}
+											onChange={handleChange}
+											className={inputClass}
+											autoComplete='tel'
+											required
+										/>
+									</div>
 
-							{/* Feedback */}
-							{status === 'success' && (
-								<motion.p
-									initial={{ opacity: 0, y: 8 }}
-									animate={{ opacity: 1, y: 0 }}
-									role='status'
-									className='text-sm text-primary'
-								>
-									{formT('success')}
-								</motion.p>
-							)}
+									<div>
+										<label
+											htmlFor='inquiry'
+											className={labelClass}
+										>
+											{formT('inquiry')}
+										</label>
 
-							{status === 'error' && (
-								<motion.p
-									initial={{ opacity: 0, y: 8 }}
-									animate={{ opacity: 1, y: 0 }}
-									role='alert'
-									className='text-sm text-red-700'
-								>
-									{formT('error')}
-								</motion.p>
-							)}
+										<div className='relative'>
+											<select
+												id='inquiry'
+												name='inquiry'
+												value={form.inquiry}
+												onChange={handleChange}
+												className={`${inputClass} appearance-none pr-10`}
+												required
+											>
+												<option
+													value=''
+													disabled
+													className='bg-linen'
+												>
+													{formT(
+														'inquiry-placeholder',
+													)}
+												</option>
 
-							{/* Submit */}
-							<div>
-								<motion.button
-									type='submit'
-									disabled={status === 'loading'}
-									whileHover={
-										shouldReduceMotion
-											? undefined
-											: { y: -3 }
-									}
-									whileTap={
-										shouldReduceMotion
-											? undefined
-											: { scale: 0.98 }
-									}
-									className='group inline-flex items-center justify-center gap-6 bg-primary px-9 py-4 text-xs uppercase tracking-[0.2em] text-shell transition-colors duration-300 hover:bg-primary/85 disabled:cursor-not-allowed disabled:opacity-60'
-								>
-									{status === 'loading'
-										? formT('sending')
-										: formT('submit')}
+												{inquiryTypes.map((type) => (
+													<option
+														key={type}
+														value={type}
+														className='bg-linen'
+													>
+														{formT(
+															`inquiry-types.${type}`,
+														)}
+													</option>
+												))}
+											</select>
 
-									<span className='transition-transform duration-300 group-hover:translate-x-2'>
-										→
-									</span>
-								</motion.button>
-							</div>
-						</form>
+											<span className='pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-xs text-primary/50'>
+												↓
+											</span>
+										</div>
+									</div>
+								</div>
+
+								{/* Message */}
+								<div>
+									<label
+										htmlFor='message'
+										className={labelClass}
+									>
+										{formT('message')}
+									</label>
+
+									<textarea
+										id='message'
+										name='message'
+										rows={5}
+										placeholder={formT(
+											'message-placeholder',
+										)}
+										value={form.message}
+										onChange={handleChange}
+										className={`${inputClass} resize-none`}
+										required
+									/>
+								</div>
+
+								{/* Feedback */}
+								{status === 'success' && (
+									<motion.p
+										initial={{ opacity: 0, y: 8 }}
+										animate={{ opacity: 1, y: 0 }}
+										role='status'
+										className='border-l border-primary/40 py-2 pl-4 text-sm leading-6 text-primary'
+									>
+										{formT('success')}
+									</motion.p>
+								)}
+
+								{status === 'error' && (
+									<motion.p
+										initial={{ opacity: 0, y: 8 }}
+										animate={{ opacity: 1, y: 0 }}
+										role='alert'
+										className='border-l border-red-700/50 py-2 pl-4 text-sm leading-6 text-red-700'
+									>
+										{formT('error')}
+									</motion.p>
+								)}
+
+								{/* Submit */}
+								<div className='pt-2'>
+									<motion.button
+										type='submit'
+										disabled={status === 'loading'}
+										whileHover={
+											shouldReduceMotion
+												? undefined
+												: { y: -2 }
+										}
+										whileTap={
+											shouldReduceMotion
+												? undefined
+												: { scale: 0.98 }
+										}
+										className='group inline-flex min-h-12 items-center justify-center gap-4 border border-primary bg-primary px-6 py-3 text-center text-[10px] uppercase tracking-[0.15em] text-shell transition-all duration-500 hover:bg-transparent hover:text-primary disabled:cursor-not-allowed disabled:opacity-60 sm:text-xs'
+									>
+										<span>
+											{status === 'loading'
+												? formT('sending')
+												: formT('submit')}
+										</span>
+
+										{status !== 'loading' && (
+											<span className='transition-transform duration-300 group-hover:translate-x-1'>
+												→
+											</span>
+										)}
+									</motion.button>
+								</div>
+							</form>
+						</div>
 					</motion.div>
 				</div>
 			</Wrapper>
