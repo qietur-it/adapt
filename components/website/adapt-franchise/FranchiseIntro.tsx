@@ -124,7 +124,7 @@ const FranchiseIntro = () => {
 							className='mt-8'
 						>
 							<Link
-								href='/apply-now'
+								href='/join-franchise'
 								className='group inline-flex min-h-12 items-center justify-center gap-4 border border-primary bg-transparent px-6 py-3 text-center text-xs uppercase tracking-[0.15em] text-primary transition-all duration-500 hover:bg-primary hover:text-shell sm:px-8 sm:text-sm'
 							>
 								<span>{button('apply-now')}</span>

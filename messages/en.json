@@ -558,6 +558,114 @@
 			}
 		}
 	},
+	"HotelOwners": {
+		"hero": {
+			"title": "Grow Your Resort with Adapt",
+			"description": "Bring your property into a distinct resort brand backed by professional operating standards, hospitality expertise and the support to build a stronger guest experience.",
+			"visualLabel": "A new perspective on resort ownership"
+		},
+
+		"benefits": {
+			"title": "Why Owners Choose Adapt",
+			"description": "Your property has its own identity and potential. Adapt brings the hospitality expertise, operating structure and ongoing support to help you strengthen its market position and deliver a more consistent guest experience.",
+			"systemLabel": "Part of the Adapt advantage",
+			"items": {
+				"positioning": {
+					"title": "A Stronger Market Position",
+					"description": "Connect your property with a distinct resort brand and a clearer market identity, helping it stand out and appeal to the right guests."
+				},
+				"standards": {
+					"title": "Professional Operating Standards",
+					"description": "Introduce consistent systems for service delivery, guest experience, quality control and day-to-day resort operations."
+				},
+				"training": {
+					"title": "A Better-Equipped Team",
+					"description": "Give your staff practical hospitality training, operational guidance and the standards needed to deliver excellent service."
+				},
+				"purchasing": {
+					"title": "Smarter Shared Purchasing",
+					"description": "Benefit from opportunities to leverage shared supplier relationships and purchasing arrangements where available."
+				},
+				"marketing": {
+					"title": "Greater Marketing Support",
+					"description": "Strengthen your property's visibility through coordinated brand positioning, promotional support and marketing initiatives."
+				},
+				"support": {
+					"title": "Ongoing Performance Support",
+					"description": "Work with an experienced hospitality team that provides operational guidance, performance reviews and practical recommendations as your resort grows."
+				}
+			}
+		},
+
+		"conversion": {
+			"title": "Convert Your Existing Hotel or Resort",
+			"description": "You don't necessarily need to start from the ground up. If you already own a hotel or resort, Adapt can explore how your property could be upgraded, repositioned and brought into our resort network.",
+			"visual": {
+				"existingLabel": "Your existing property",
+				"adaptLabel": "An Adapt resort",
+				"caption": "A property with renewed potential"
+			},
+			"processLabel": "The Conversion Journey",
+			"processTitle": "Keep What Works. Improve What Matters.",
+			"processDescription": "Every property is different. We begin by understanding what you have before identifying the changes needed to meet Adapt's brand and operating standards.",
+			"steps": {
+				"assessment": {
+					"title": "Property Assessment",
+					"description": "Review the property's location, facilities, condition, market potential and existing operational strengths."
+				},
+				"planning": {
+					"title": "A Tailored Conversion Plan",
+					"description": "Identify the improvements, investments and operational changes required to bring the property in line with Adapt standards."
+				},
+				"transformation": {
+					"title": "Rebranding & Preparation",
+					"description": "Coordinate agreed property upgrades, brand integration, operating systems, recruitment and team training."
+				},
+				"reopening": {
+					"title": "Launch as an Adapt Resort",
+					"description": "Prepare for reopening with the Adapt identity, guest experience standards and ongoing operational support."
+				}
+			}
+		},
+		"newDevelopment": {
+			"title": "Build a New Adapt Resort",
+			"description": "Starting a new resort project? Work with Adapt from the earliest stages of development. We can help shape the concept, guide the design towards our brand standards and prepare the property, team and operations for a successful opening."
+		},
+		"requirements": {
+			"title": "What We Look For",
+			"description": "We look for properties and development opportunities with the potential to become successful Adapt resorts. Location, site or property suitability, financial capacity and a shared commitment to long-term quality all help us assess whether a partnership is the right fit."
+		},
+
+		"joiningProcess": {
+			"title": "How Joining Works",
+			"description": "Every partnership begins with understanding your property and what you want to achieve. We work through each stage with you, from the first conversation to the day your resort opens under the Adapt brand.",
+			"steps": [
+				{
+					"title": "Make an Enquiry",
+					"description": "Tell us about your property or proposed development and your interest in joining Adapt."
+				},
+				{
+					"title": "Property or Site Review",
+					"description": "We assess the location, facilities, development potential and overall suitability for the Adapt brand."
+				},
+				{
+					"title": "Partnership Agreement",
+					"description": "Once there is a shared understanding, we establish the partnership structure, responsibilities and agreed terms."
+				},
+				{
+					"title": "Prepare for Opening",
+					"description": "We support the transition through brand preparation, operational planning, recruitment and staff training."
+				},
+				{
+					"title": "Open with Adapt",
+					"description": "Your resort opens with the Adapt brand, operating framework and ongoing support behind it."
+				}
+			],
+			"applicationTitle": "Could Your Property Be the Next Adapt Resort?",
+			"applicationDescription": "Take the first step towards a partnership. Tell us about your property and our team will help you explore the possibilities.",
+			"applicationButton": "Start Your Application"
+		}
+	},
 	"Contact": {
 		"address": "No. 1234 Adapt Resort Avenue, British Street, Akwa Ibom State, Nigeria",
 		"tel": "+2348012345678",

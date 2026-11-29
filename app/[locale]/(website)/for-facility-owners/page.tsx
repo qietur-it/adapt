@@ -1,24 +1,24 @@
-'use client';
-
-import { useTranslations } from 'next-intl';
-
-import Wrapper from '@/components/website/Wrapper';
-import UnderConstruction from '@/components/website/UnderConstruction';
+import HotelOwnersHero from '@/components/website/hotel-owner/HotelOwnersHero';
+import HotelOwnersBenefits from '@/components/website/hotel-owner/HotelOwnersBenefits';
+import HotelOwnersConversion from '@/components/website/hotel-owner/HotelOwnersConversion';
+import HotelOwnersRequirements from '@/components/website/hotel-owner/HotelOwnersRequirements';
+import HotelOwnersJoiningProcess from '@/components/website/hotel-owner/HotelOwnersJoiningProcess';
+import HotelOwnersNewDevelopment from '@/components/website/hotel-owner/HotelOwnersNewDevelopment';
 
 const ForFacilityOwners = () => {
-	const t = useTranslations('Navigation');
-
 	return (
 		<div className=''>
-			<section className='min-h-[20svh] flex items-end'>
-				<Wrapper>
-					<h1 className='font-display text-5xl text-mangrove'>
-						{t('for-facility-owners')}
-					</h1>
-				</Wrapper>
-			</section>
+			<HotelOwnersHero />
 
-			<UnderConstruction />
+			<HotelOwnersBenefits />
+
+			<HotelOwnersConversion />
+
+			<HotelOwnersNewDevelopment />
+
+			<HotelOwnersRequirements />
+
+			<HotelOwnersJoiningProcess />
 		</div>
 	);
 };
