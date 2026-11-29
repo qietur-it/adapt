@@ -424,6 +424,140 @@
 			]
 		}
 	},
+	"Government": {
+		"hero": {
+			"title": "Partnering with Governments to Grow Tourism",
+			"description": "Adapt works with state and national governments to develop resorts that attract visitors, create jobs and strengthen local economies."
+		},
+		"partnershipModels": {
+			"eyebrow": "Working Together",
+			"title": "Ways We Can Partner",
+			"description": "There is no single structure for every destination. We work with government partners to identify an approach that aligns with their assets, development priorities and objectives.",
+			"modelLabel": "Partnership Model",
+			"diagram": {
+				"adapt": "Adapt",
+				"partner": "Government Partner"
+			},
+			"models": {
+				"ppp": {
+					"title": "Public-Private Partnership",
+					"description": "Government provides land or an existing asset, while Adapt and private investors work together to develop and operate the resort."
+				},
+				"jointVenture": {
+					"title": "Joint Venture",
+					"description": "A shared-ownership arrangement with clearly agreed investment contributions, responsibilities and an operating role for Adapt."
+				},
+				"franchise": {
+					"title": "Government Resort Franchise",
+					"description": "Bring an existing government-owned resort into the Adapt network through our brand, operating standards and hospitality management framework."
+				},
+				"advisory": {
+					"title": "Advisory Services",
+					"description": "Get support with feasibility assessments, development planning and the selection of an appropriate resort operator."
+				}
+			}
+		},
+		"whatWeBring": {
+			"eyebrow": "Our Contribution",
+			"title": "What Adapt Brings to the Table",
+			"description": "A successful resort requires more than a location and an investment. Adapt brings the brand, operating expertise, people and project coordination needed to turn a development opportunity into a professionally managed hospitality destination.",
+			"capabilities": {
+				"operatingModel": {
+					"title": "A Tested Operating Model",
+					"description": "An established framework for resort operations, service delivery, quality control and consistent guest experiences."
+				},
+				"resortBrand": {
+					"title": "A Distinct Resort Brand",
+					"description": "A recognisable hospitality identity that helps position the destination and create a consistent experience for guests."
+				},
+				"training": {
+					"title": "Local Team Training",
+					"description": "Practical hospitality training and operational guidance to equip local teams with the skills and standards required."
+				},
+				"projectManagement": {
+					"title": "Project Management",
+					"description": "Coordination and guidance from planning and development through preparation, recruitment and resort opening."
+				},
+				"reporting": {
+					"title": "Regular Reporting",
+					"description": "Structured performance updates and communication that keep government partners informed about project progress and operations."
+				}
+			}
+		},
+		"localBenefits": {
+			"eyebrow": "Beyond the Destination",
+			"title": "Benefits That Stay in the Community",
+			"description": "A successful resort should create value far beyond its boundaries. We work to ensure that tourism development supports the people, businesses and natural environments that make each destination unique.",
+			"items": {
+				"employment": {
+					"label": "People & Opportunity",
+					"title": "Local Jobs. Lasting Skills.",
+					"description": "Prioritise local recruitment and invest in practical hospitality training, creating opportunities for people to build careers and participate in the growth of their destination."
+				},
+				"supply": {
+					"label": "Enterprise & Economy",
+					"title": "More Value in the Local Economy.",
+					"description": "Where practical, connect resort operations with local farmers, producers, service providers and businesses, helping more tourism revenue circulate within the community."
+				},
+				"environment": {
+					"label": "Environment & Responsibility",
+					"title": "Growth That Respects Its Surroundings.",
+					"description": "Apply responsible operating practices and environmental standards that consider energy use, water conservation and waste management."
+				}
+			}
+		},
+		"governance": {
+			"eyebrow": "Accountability & Partnership",
+			"title": "Clear Governance, Clear Reporting",
+			"description": "Strong partnerships depend on transparency and shared responsibility. From the outset, we establish clear expectations, agreed performance measures and consistent communication with our government partners.",
+			"frameworkLabel": "Our Governance Framework",
+			"frameworkStatus": "Built on accountability",
+			"frameworkTitle": "A Partnership You Can Follow.",
+			"frameworkDescription": "A structured approach that keeps responsibilities visible, progress measurable and communication open throughout the partnership.",
+			"frameworkSignature": "Adapt Partnership Framework",
+			"principles": {
+				"targets": {
+					"title": "Agreed Targets & Responsibilities",
+					"description": "Establish shared objectives, clear performance expectations and defined responsibilities so every partner understands what success looks like."
+				},
+				"reporting": {
+					"title": "Regular Performance Reporting",
+					"description": "Provide structured updates on agreed operational and performance indicators, giving partners a consistent view of progress and results."
+				},
+				"communication": {
+					"title": "Open Lines of Communication",
+					"description": "Maintain direct, constructive communication with designated government representatives to address challenges, share developments and keep decisions moving."
+				}
+			}
+		},
+		"africaReach": {
+			"eyebrow": "A Wider Vision",
+			"title": "Built to Be Replicated Across Africa",
+			"description": "Every destination has its own character, opportunities and challenges. Adapt's approach is designed to be flexible enough to work across different markets while maintaining the operational standards and guest experience that define our brand.",
+			"mapAlt": "Abstract illustration representing Adapt's reach across Africa",
+			"mapLabels": {
+				"north": "North Africa",
+				"south": "Southern Africa"
+			},
+			"mapCaption": "One continent. Many possibilities.",
+			"principlesLabel": "A Flexible Partnership Approach",
+			"principlesIntro": "A consistent standard, shaped around each destination.",
+			"principles": {
+				"localContext": {
+					"title": "Designed Around Local Context",
+					"description": "We consider each country's tourism priorities, regulations, investment environment and local market conditions when structuring a partnership."
+				},
+				"flexibleModels": {
+					"title": "Flexible Partnership Models",
+					"description": "From public-private partnerships to franchise and advisory arrangements, the structure can be adapted to suit the opportunity and the partners involved."
+				},
+				"sharedAmbition": {
+					"title": "A Shared Vision for Growth",
+					"description": "We welcome conversations with governments and development partners across Africa who share our ambition to build professionally managed, sustainable resort destinations."
+				}
+			}
+		}
+	},
 	"Contact": {
 		"address": "No. 1234 Adapt Resort Avenue, British Street, Akwa Ibom State, Nigeria",
 		"tel": "+2348012345678",

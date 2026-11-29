@@ -10,10 +10,12 @@ const Reachout = ({
 	position = 'right',
 	title = 'Contact',
 	text = 'Please reach out to us to know more about our partnership and opportunities:',
+	background = 'shell',
 }: {
 	position?: 'left' | 'right';
 	title?: string;
 	text?: string;
+    background?: 'shell' | 'linen';
 }) => {
 	const button = useTranslations('Buttons');
 	const contact = useTranslations('Contact');
@@ -46,8 +48,10 @@ const Reachout = ({
 		},
 	};
 
+    const selectedBackground = background === 'shell' ? 'bg-shell' : 'bg-linen';
+
 	return (
-		<section className='relative isolate w-full overflow-hidden bg-shell py-20 sm:py-24 lg:py-28'>
+		<section className={`relative isolate w-full overflow-hidden ${selectedBackground} py-20 sm:py-24 lg:py-28`}>
 			{/* Background */}
 			<div className='absolute inset-0 -z-10'>
 				<div className='absolute inset-x-0 bottom-0 h-[55%] bg-primary' />
@@ -71,19 +75,7 @@ const Reachout = ({
 							once: true,
 							amount: 0.2,
 						}}
-						className='
-              relative w-full
-              bg-shell
-              px-6 py-9
-              shadow-[0_25px_70px_rgba(0,0,0,0.09)]
-              sm:w-[90%]
-              sm:px-10 sm:py-12
-              md:w-[80%]
-              md:px-12 md:py-14
-              lg:w-[65%]
-              xl:w-[55%]
-              xl:px-14 xl:py-16
-            '
+						className={`w-full max-w-2xl rounded-lg border border-primary/15 ${selectedBackground} p-6 sm:p-8 lg:p-10`}
 					>
 						{/* Decorative Line */}
 						<motion.span
