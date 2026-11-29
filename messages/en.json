@@ -41,24 +41,69 @@
 		"explore-experience": "Explore Experience",
 		"book-room": "Reserve This Room",
 		"contact": "Get in Touch",
+		"contact-us": "Contact Us",
 		"previous": "Previous",
 		"next": "Next",
-		"get-in-touch": "Get in Touch"
+		"get-in-touch": "Get in Touch",
+		"explore-franchise": "Explore Franchise",
+		"start-converstation": "Start a Conversation"
 	},
 	"Home": {
 		"hero": {
-			"headline": "Escape to a World of Natural Luxury",
-			"text": "Discover a sanctuary where nature, comfort, and thoughtful hospitality come together. At Adapt Resorts, every moment invites you to slow down, reconnect, and experience the beauty of exceptional living. From tranquil surroundings to carefully curated experiences, find your own little paradise away from the ordinary.",
-			"action": "Book Your Stay",
-			"sub-action": "Discover Adapt"
+			"headline": "Resort Franchise Opportunities in Cross River and Across Africa",
+			"text": "Adapt helps governments and hotel owners turn tourism assets into well-run, profitable resorts. Partner with us to build, convert or brand a resort on a proven operating model."
+		},
+		"partnerships": {
+			"title": "Choose How You Want to Partner",
+			"description": "Whether you're shaping the future of a destination or growing an existing hospitality business, discover how you can partner with Adapt.",
+			"government": {
+				"title": "For Governments",
+				"description": "Work with Adapt to develop resorts that attract visitors, create jobs and grow local revenue.",
+				"button": "For Governments"
+			},
+			"owners": {
+				"title": "For Hotel & Resort Owners",
+				"description": "Join the Adapt franchise and bring professional standards, operational expertise and ongoing support to your property.",
+				"button": "For Hotel & Resort Owners"
+			}
+		},
+		"whyAdapt": {
+			"title": "Why Partners Choose Adapt",
+			"description": "A distinct resort brand, clear operating standards and hands-on support, built on real experience of operating in Nigeria.",
+			"points": {
+				"model": {
+					"title": "A Proven Operating Model",
+					"description": "Benefit from an established approach to resort operations, hospitality management and delivering consistent guest experiences."
+				},
+				"knowledge": {
+					"title": "Local Market Knowledge",
+					"description": "Build on practical knowledge of Nigeria's hospitality landscape, local opportunities and the needs of the markets we serve."
+				},
+				"support": {
+					"title": "Training & Hands-on Support",
+					"description": "Access professional guidance, operational standards and ongoing support to help your property deliver its full potential."
+				},
+				"growth": {
+					"title": "Built for African Markets",
+					"description": "A partnership model designed to be adapted and repeated across African markets while respecting the character of each destination."
+				}
+			},
+			"closing": "One partnership. Clear standards. A shared ambition to grow hospitality across Africa."
+		},
+		"glance": {
+			"title": "Adapt at a Glance",
+			"resorts": "Resorts",
+			"rooms": "Rooms",
+			"jobs": "Local Jobs Created",
+			"founded": "Founded"
 		},
 		"about": {
 			"title": "Visit Our Natural Paradise and Reconnect With Yourself",
 			"text": "Leave the everyday behind and immerse yourself in a world of natural beauty, serenity, and exceptional hospitality. At Adapt Resorts, every detail is thoughtfully considered to create an atmosphere where you can slow down, rediscover yourself, and enjoy meaningful moments with the people who matter most."
 		},
 		"hero3": {
-			"title": "Experience the Art of All-Inclusive Living",
-			"text": "Your perfect escape begins here. Indulge in effortless comfort, exceptional hospitality, and thoughtfully curated experiences, all surrounded by breathtaking natural beauty. From the moment you arrive, every detail is taken care of, leaving you free to relax, explore, and savour every moment."
+			"title": "Ready to Build the Future of Resort Hospitality in Africa?",
+			"text": "Tell us about your project and our development team will reply within two working days."
 		},
 		"hero4": {
 			"title": "Discover Your Perfect Retreat",
