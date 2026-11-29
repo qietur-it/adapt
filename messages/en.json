@@ -667,6 +667,41 @@
 			"applicationButton": "Start Your Application"
 		}
 	},
+	"OurResorts": {
+		"hero": {
+			"title": "Our Resorts",
+			"description": "See the Adapt standard in practice."
+		},
+		"showcase": {
+			"title": "The Adapt Portfolio",
+			"description": "Each Adapt resort reflects our approach to thoughtful development, distinctive hospitality and professional resort management. Explore a selection of properties that demonstrate the standard we bring to every partnership.",
+			"footerNote": "A portfolio of possibilities",
+			"rooms": "Rooms"
+		},
+		"standards": {
+			"title": "What Makes a Resort an Adapt Resort",
+			"description": "A distinctive resort experience is built on more than a beautiful setting. We bring together thoughtful design, considered service, well-planned facilities and consistent quality standards to create properties guests can trust.",
+			"items": [
+				{
+					"title": "Consistent Design",
+					"description": "A recognisable design approach that balances comfort, functionality and the character of each destination."
+				},
+				{
+					"title": "Considered Service",
+					"description": "Professional hospitality standards and trained teams who deliver thoughtful, dependable guest experiences."
+				},
+				{
+					"title": "Purposeful Facilities",
+					"description": "Well-planned amenities and spaces that support the needs of guests and the smooth operation of each resort."
+				},
+				{
+					"title": "Quality Assurance",
+					"description": "Ongoing checks, operational oversight and performance standards that help maintain consistency over time."
+				}
+			],
+			"statement": "One distinctive standard. Every resort shaped by its own local character."
+		}
+	},
 	"Contact": {
 		"address": "No. 1234 Adapt Resort Avenue, British Street, Akwa Ibom State, Nigeria",
 		"tel": "+2348012345678",
