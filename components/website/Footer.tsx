@@ -187,7 +187,7 @@ const Footer = () => {
 			<motion.section {...reveal} className='py-14 md:py-20'>
 				<Wrapper className='flex flex-col justify-between gap-14 md:flex-row md:gap-16'>
 					{/* Navigation links */}
-					<div className='grid grid-cols-2 md:grid-cols-3 gap-10 md:gap-40'>
+					<div className='grid grid-cols-2 lg:grid-cols-4 gap-10 md:gap-40'>
 						<FooterColumn
 							title={fot('links1')}
 							links={primaryLinks}
@@ -200,37 +200,37 @@ const Footer = () => {
 							translate={nav}
 						/>
 
-                        <FooterColumn
-                            title={fot('links3')}
-                            links={legalLinks}
-                            translate={nav}
-                        />
+						<FooterColumn
+							title={fot('links3')}
+							links={legalLinks}
+							translate={nav}
+						/>
+
+						{/* Contact */}
+						<motion.div {...item} className='max-w-64'>
+							<h4 className='mb-5 text-xl md:text-2xl'>
+								{fot('contact-title')}
+							</h4>
+
+							<div className='flex flex-col gap-4 text-sm leading-relaxed md:text-base'>
+								<p>{con('address')}</p>
+
+								<a
+									href='tel:+2348012345678'
+									className='w-fit transition-opacity hover:opacity-60'
+								>
+									{con('tel')}
+								</a>
+
+								<a
+									href='mailto:contact@adapt.com'
+									className='w-fit transition-opacity hover:opacity-60'
+								>
+									{con('mail')}
+								</a>
+							</div>
+						</motion.div>
 					</div>
-
-					{/* Contact */}
-					<motion.div {...item} className='max-w-64'>
-						<h4 className='mb-5 text-xl md:text-2xl'>
-							{fot('contact-title')}
-						</h4>
-
-						<div className='flex flex-col gap-4 text-sm leading-relaxed md:text-base'>
-							<p>{con('address')}</p>
-
-							<a
-								href='tel:+2348012345678'
-								className='w-fit transition-opacity hover:opacity-60'
-							>
-								{con('tel')}
-							</a>
-
-							<a
-								href='mailto:contact@adapt.com'
-								className='w-fit transition-opacity hover:opacity-60'
-							>
-								{con('mail')}
-							</a>
-						</div>
-					</motion.div>
 				</Wrapper>
 			</motion.section>
 
