@@ -11,7 +11,7 @@
 
 		"franchise-support": "Support & Standards",
 		"join-franchise": "Apply to Join",
-		"impact": "Sustainability & Community Impact",
+		"impact": "Community Impact",
 		"leadership-team": "Leadership Team",
 		"downloads": "Downloads",
 		"faqs": "FAQs",
@@ -853,6 +853,60 @@
 			"title": "Ready to Talk?",
 			"description": "Take the next step towards becoming an Adapt partner. Tell us about your property or development plans and start a conversation with our team.",
 			"button": "Apply to Join Adapt"
+		}
+	},
+	"Sustainability": {
+		"hero": {
+			"title": "Responsible Resorts",
+			"description": "Resorts that benefit guests, owners and the communities around them."
+		},
+		"jobs": {
+			"title": "Local Jobs and Skills",
+			"description": "Our resorts create opportunities for people in their host communities through local recruitment, structured training and initiatives that support personal and professional development.",
+			"stats": {
+				"jobs": {
+					"label": "Local employment",
+					"description": "Jobs created through resort operations and related activities."
+				},
+				"schoolTrainings": {
+					"label": "School training",
+					"description": "Training engagements supporting learning and skills development."
+				},
+				"empowermentHours": {
+					"label": "Community empowerment",
+					"description": "Hours dedicated to community empowerment and development training."
+				}
+			}
+		},
+		"localSourcing": {
+			"title": "Buying Local",
+			"description": "We prioritise local suppliers, producers and businesses wherever quality, availability and value allow. By sourcing closer to our resorts, we help strengthen local enterprise, support livelihoods and ensure more of the value created by tourism stays within the surrounding community."
+		},
+		"environment": {
+			"title": "Caring for the Environment",
+			"description": "Every Adapt resort is guided by environmental standards that encourage responsible use of resources. We focus on energy efficiency, careful water management and responsible waste practices, helping protect the natural settings that make each destination special."
+		},
+		"communities": {
+			"title": "Working with Communities",
+			"description": "Our relationship with a destination begins before a resort opens and continues throughout its operation. We engage with host communities, listen to local perspectives and seek opportunities to make tourism a positive, lasting part of the local economy."
+		},
+		"progress": {
+			"title": "How We Measure Progress",
+			"description": "Responsible resort development requires more than good intentions. We monitor key areas of performance and use regular reporting to understand our impact, identify opportunities for improvement and remain accountable to our partners and host communities.",
+			"items": {
+				"employment": {
+					"title": "Jobs and Skills",
+					"description": "We track local employment, recruitment and training to understand how our resorts contribute to livelihoods and skills development."
+				},
+				"localSpend": {
+					"title": "Local Economic Contribution",
+					"description": "We monitor local purchasing and supplier relationships to assess how much economic value is retained within host communities."
+				},
+				"environment": {
+					"title": "Environmental Performance",
+					"description": "We review energy use, water management and waste practices to identify areas where resort operations can become more responsible."
+				}
+			}
 		}
 	},
 	"Reservations": {

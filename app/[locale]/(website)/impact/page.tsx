@@ -1,24 +1,19 @@
-'use client';
-
-import { useTranslations } from 'next-intl';
-
-import Wrapper from '@/components/website/Wrapper';
-import UnderConstruction from '@/components/website/UnderConstruction';
+import SustainabilityHero from '@/components/website/sustainability/SustainabilityHero';
+import SustainabilityJobs from '@/components/website/sustainability/SustainabilityJobs';
+import SustainabilityEnvironment from '@/components/website/sustainability/SustainabilityEnvironment';
+import SustainabilityCommunities from '@/components/website/sustainability/SustainabilityCommunities';
+import SustainabilityLocalSourcing from '@/components/website/sustainability/SustainabilityLocalSourcing';
+import SustainabilityProgress from '@/components/website/sustainability/SustainabilityProgress';
 
 const Impact = () => {
-	const t = useTranslations('Navigation');
-
 	return (
 		<div className=''>
-			<section className='min-h-[20svh] flex items-end'>
-				<Wrapper>
-					<h1 className='font-display text-5xl text-mangrove'>
-						{t('impact')}
-					</h1>
-				</Wrapper>
-			</section>
-
-			<UnderConstruction />
+			<SustainabilityHero />
+			<SustainabilityJobs />
+			<SustainabilityLocalSourcing />
+			<SustainabilityEnvironment />
+			<SustainabilityCommunities />
+			<SustainabilityProgress />
 		</div>
 	);
 };
