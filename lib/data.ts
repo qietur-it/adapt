@@ -110,6 +110,25 @@ export const navigation = [
 
 export type NavigationType = (typeof navigation)[number];
 
+// Grouped list: used by the header
+export const headerNavigation = [
+	{ type: 'link', href: '/', key: 'home' },
+	{ type: 'link', href: '/about', key: 'about' },
+	{ type: 'link', href: '/adapt-franchise', key: 'adapt-franchise' },
+	{
+		type: 'group',
+		key: 'partners',
+		children: [
+			{ href: '/for-governments', key: 'for-governments' },
+			{ href: '/for-facility-owners', key: 'for-facility-owners' },
+		],
+	},
+	{ type: 'link', href: '/our-resorts', key: 'our-resorts' },
+	{ type: 'link', href: '/contact', key: 'contact' },
+] as const;
+
+export type HeaderNavigationType = (typeof headerNavigation)[number];
+
 export const socialLinks = [
 	{
 		name: 'Facebook',
