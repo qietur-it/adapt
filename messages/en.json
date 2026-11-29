@@ -46,7 +46,8 @@
 		"next": "Next",
 		"get-in-touch": "Get in Touch",
 		"explore-franchise": "Explore Franchise",
-		"start-converstation": "Start a Conversation"
+		"start-converstation": "Start a Conversation",
+		"apply-now": "Apply Now"
 	},
 	"Home": {
 		"hero": {
@@ -221,18 +222,81 @@
 			"description": "Enjoy the perfect balance of comfort, convenience, and thoughtful hospitality. Our carefully selected amenities are designed to make every part of your stay effortless, giving you more time to relax, explore, and enjoy everything the resort has to offer."
 		}
 	},
-	"Experience": {
+	"Franchise": {
 		"hero": {
-			"title": "Experiences Beyond the Ordinary",
-			"description": "Discover a world of moments worth experiencing. Whether you're seeking relaxation, adventure, or meaningful time with the people who matter, every experience at Adapt Resorts is an invitation to make your stay truly unforgettable."
+			"title": "The Adapt Franchise",
+			"description": "A complete framework for building, converting and operating a resort under the Adapt brand."
 		},
 		"intro": {
-			"title": "Moments Made to Be Experienced",
-			"description": "From peaceful escapes to exciting activities, discover experiences thoughtfully curated to suit every mood and occasion. Whether enjoyed alone or shared with loved ones, there's always something special waiting for you."
+			"title": "What the Franchise Includes",
+			"description": "Use of the Adapt brand; operating standards and manuals; staff training; marketing and distribution support; purchasing support; and regular performance reviews with your Adapt team."
+		},
+		"threeWays": {
+			"title": "Three Ways to Join",
+			"description": "Every property has a different starting point. Whether you're building from the ground up, transforming an existing hotel or developing a public asset, there's a way to partner with Adapt.",
+			"newBuild": {
+				"title": "New Build",
+				"description": "Develop a new resort designed around Adapt's brand identity, operational model and hospitality standards from the very beginning."
+			},
+			"conversion": {
+				"title": "Conversion",
+				"description": "Rebrand and upgrade an existing hotel or resort, bringing it into the Adapt network with professional standards and operational support."
+			},
+			"government": {
+				"title": "Government-backed Development",
+				"description": "Partner with Adapt to develop or transform a public asset or site into a professionally operated hospitality destination."
+			}
+		},
+		"rightForYou": {
+			"eyebrow": "The Right Partnership",
+			"title": "Is Adapt Right for You?",
+			"description": "We work with owners who have land or an existing property with strong potential, governments with tourism assets to develop, and investors who want exposure to African hospitality. We look for a good location, financial capacity and a long-term commitment to quality.",
+			"criteriaTitle": "What we look for",
+			"criteria": {
+				"location": "A good location",
+				"capacity": "Financial capacity",
+				"commitment": "Long-term commitment"
+			},
+			"visual": {
+				"centerLabel": "Adapt Partnership"
+			},
+			"audiences": {
+				"owners": "Property Owners",
+				"governments": "Governments",
+				"investors": "Investors"
+			}
+		},
+		"process": {
+			"title": "From Enquiry to Opening",
+			"description": "A clear, collaborative journey from your first conversation with Adapt to welcoming your first guests.",
+			"stepLabel": "Stage",
+			"steps": {
+				"conversation": {
+					"title": "First Conversation",
+					"description": "Tell us about your vision, property or investment goals. We explore your plans and discuss how an Adapt partnership could work."
+				},
+				"review": {
+					"title": "Site & Market Review",
+					"description": "We assess the location, property potential and market opportunity to understand the project's feasibility and requirements."
+				},
+				"agreement": {
+					"title": "Agreement",
+					"description": "Once the opportunity is approved, we agree on the partnership structure, responsibilities, commercial terms and next steps."
+				},
+				"preOpening": {
+					"title": "Pre-opening Support",
+					"description": "We work together on preparations, including design alignment, operational planning, recruitment, training and quality standards."
+				},
+				"opening": {
+					"title": "Opening & Ongoing Support",
+					"description": "Your resort opens with the Adapt operating framework in place, supported by ongoing guidance, standards and operational oversight."
+				}
+			},
+			"footer": "Five stages. One shared goal: a resort built to deliver lasting value."
 		},
 		"closing": {
-			"title": "Make Every Moment Count",
-			"description": "The best memories often come from the simplest moments. Take your time, explore something new, indulge in the little pleasures, and make the most of everything our resort has to offer."
+			"title": "Understanding the Investment",
+			"description": "Franchise fees, royalties and build or conversion costs vary by project size, location and model. Share your project details and we will send an indicative investment outline."
 		},
 		"meals": {
 			"title": "A Taste of Something Special",

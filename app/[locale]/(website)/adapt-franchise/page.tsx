@@ -1,22 +1,26 @@
-import Reachout from "@/components/website/legals/Reachout";
-import ExperienceHero from "@/components/website/experience/ExperienceHero";
-import ExperienceIntro from "@/components/website/experience/ExperienceIntro";
-import ExperienceMeals from "@/components/website/experience/ExperienceMeals";
-import ExperienceMoonshot from "@/components/website/experience/ExperienceMoonshot";
+import Reachout from '@/components/website/legals/Reachout';
+import FranchiseHero from '@/components/website/adapt-franchise/FranchiseHero';
+import FranchiseIntro from '@/components/website/adapt-franchise/FranchiseIntro';
+// import FranchiseMeals from '@/components/website/adapt-franchise/FranchiseMeals';
+import FranchiseProcess from '@/components/website/adapt-franchise/FranchiseProcess';
+import FranchiseMoonshot from '@/components/website/adapt-franchise/FranchiseMoonshot';
+import FranchiseThreeWays from '@/components/website/adapt-franchise/FranchiseThreeWays';
+import FranchiseRightForYou from '@/components/website/adapt-franchise/FranchiseRightForYou';
 
-const Experience = () => {
+const Franchise = () => {
+	return (
+		<div className=''>
+			<FranchiseHero />
+			<FranchiseIntro />
+			<FranchiseThreeWays />
+			<FranchiseRightForYou />
 
-  return <div className="">
-    <ExperienceHero />
+			<FranchiseProcess />
+			{/* <FranchiseMeals /> */}
+			<FranchiseMoonshot />
+			<Reachout title='Take the First Step' />
+		</div>
+	);
+};
 
-    <ExperienceIntro />
-
-    <ExperienceMeals />
-
-    <ExperienceMoonshot />
-
-    <Reachout />
-  </div>
-}
-
-export default Experience;
+export default Franchise;
