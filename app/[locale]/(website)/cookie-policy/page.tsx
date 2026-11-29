@@ -1,24 +1,24 @@
-"use client"
+'use client';
 
-import { useTranslations } from "next-intl";
+import { useTranslations } from 'next-intl';
 
-import Wrapper from "@/components/website/Wrapper";
-import UnderConstruction from "@/components/website/UnderConstruction";
+import Highlight from '@/components/website/legals/Highlight';
+import UnderConstruction from '@/components/website/UnderConstruction';
 
 const CookiePolicy = () => {
-  const t = useTranslations("Navigation");
+	const cookie = useTranslations('CookiePolicy');
 
-  return <div className="">
-    <section className="min-h-[20svh] flex items-end">
-      <Wrapper>
-        <h1 className="font-display text-5xl text-mangrove">
-          {t("cookie-policy")}
-        </h1>
-      </Wrapper>
-    </section>
+	return (
+		<div className=''>
+			<Highlight
+				title={cookie('page-title')}
+				image={"url('/wide_image_2.png')"}
+				position='right'
+			/>
 
-    <UnderConstruction />
-  </div>
-}
+			<UnderConstruction />
+		</div>
+	);
+};
 
 export default CookiePolicy;

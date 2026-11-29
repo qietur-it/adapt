@@ -1176,17 +1176,6 @@
 			"emailReminder": "Please check your inbox for the Application Checklist. If it doesn't arrive, check your spam or junk folder."
 		}
 	},
-	"Reservations": {
-		"roomForm": {
-			"title": "Reserve Room",
-			"checkIn": "Check-in",
-			"checkOut": "Check-out",
-			"guestsLabel": "Number of Guests",
-			"guestCount": "{count, plural, one {# Guest} other {# Guests}}",
-			"removeGuest": "Remove one guest",
-			"addGuest": "Add one guest"
-		}
-	},
 	"FranchiseDisclaimer": {
 		"title": "Franchise Disclaimer",
 		"contact-title": "Reach Out to Us",
@@ -2648,5 +2637,8 @@
 				]
 			}
 		]
+	},
+	"CookiePolicy": {
+		"page-title": "Cookie Policy"
 	}
 }

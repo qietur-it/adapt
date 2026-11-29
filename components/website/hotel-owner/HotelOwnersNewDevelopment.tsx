@@ -4,11 +4,13 @@ import { useTranslations } from 'next-intl';
 import { motion, useReducedMotion } from 'motion/react';
 
 import Wrapper from '../Wrapper';
+import { Link } from '@/i18n/navigation';
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
 const HotelOwnersNewDevelopment = () => {
 	const t = useTranslations('HotelOwners.newDevelopment');
+    const button = useTranslations('Buttons');
 	const reduceMotion = useReducedMotion();
 
 	return (
@@ -50,6 +52,18 @@ const HotelOwnersNewDevelopment = () => {
 						<p className='mt-7 max-w-lg text-sm leading-7 text-primary/65 sm:text-base sm:leading-8'>
 							{t('description')}
 						</p>
+
+						{/* CTA */}
+						<Link
+							href='/join-franchise'
+							className='mt-6 group inline-flex min-h-12 items-center justify-center gap-4 border border-primary bg-transparent px-6 py-3 text-center text-xs uppercase tracking-[0.15em] text-primary transition-all duration-500 hover:bg-primary hover:text-shell sm:px-8 sm:text-sm'
+						>
+							<span>{button('apply-now')}</span>
+
+							<span className='transition-transform duration-300 group-hover:translate-x-1'>
+								→
+							</span>
+						</Link>
 					</motion.div>
 
 					{/* Architectural resort illustration */}
