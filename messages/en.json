@@ -956,6 +956,115 @@
 			}
 		}
 	},
+	"Apply": {
+		"hero": {
+			"title": "Apply to Join Adapt",
+			"description": "Start your application. It takes about 10 minutes."
+		},
+		"preparation": {
+			"title": "What to Have Ready",
+			"description": "A little preparation will help you complete your application with confidence. You do not need every detail finalised, but having the following information available will make the process easier.",
+			"items": {
+				"ownerDetails": {
+					"title": "Owner or Organisation Details",
+					"description": "Basic information about the property owner, company or organisation submitting the application."
+				},
+				"propertyInformation": {
+					"title": "Property or Site Information",
+					"description": "The property's location, current condition, existing facilities and any relevant development plans."
+				},
+				"projectTimeline": {
+					"title": "Project Type and Timeline",
+					"description": "An indication of whether you are converting an existing property or developing a new resort, and your anticipated project timeline."
+				},
+				"financialCapacity": {
+					"title": "Summary of Financial Capacity",
+					"description": "A general overview of the funding available or the proposed approach to financing the project."
+				}
+			}
+		},
+		"form": {
+			"title": "Tell Us About Your Project",
+			"description": "Share a few details about yourself and your property or development plans. Our team will use this information to understand your opportunity and determine the best way to move forward.",
+			"sideNote": "Every successful partnership starts with a conversation.",
+			"applicantHeading": "Your Details",
+			"projectHeading": "Your Project",
+			"requiredNote": "Fields marked * are required",
+			"fields": {
+				"applicantName": "Full Name *",
+				"email": "Email Address *",
+				"phone": "Phone Number *",
+				"organisation": "Organisation or Company",
+				"organisationType": "Organisation Type *",
+				"country": "Country *",
+				"location": "Property or Site Location *",
+				"projectType": "Project Type *",
+				"propertyDescription": "Tell Us About the Property or Site *",
+				"roomCount": "Number of Existing or Planned Rooms",
+				"openingDate": "Target Opening Date",
+				"fundingApproach": "Funding Approach *",
+				"referralSource": "How Did You Hear About Adapt?"
+			},
+			"placeholders": {
+				"applicantName": "Enter your full name",
+				"email": "you@example.com",
+				"phone": "Enter your phone number",
+				"organisation": "Enter your organisation name",
+				"country": "Enter country",
+				"location": "City, state or region",
+				"propertyDescription": "Describe the property, its current condition, facilities or your proposed development...",
+				"roomCount": "e.g. 40",
+				"select": "Select an option"
+			},
+			"options": {
+				"individual": "Individual",
+				"company": "Company",
+				"partnership": "Partnership",
+				"government": "Government or Public Institution",
+				"other": "Other",
+				"existing": "Existing Hotel or Resort",
+				"new": "New Resort Development",
+				"undecided": "Not Yet Decided",
+				"selfFunded": "Self-funded",
+				"investors": "Private Investors",
+				"financing": "Bank or Institutional Financing",
+				"combination": "Combination of Funding Sources",
+				"website": "Adapt Website",
+				"social": "Social Media",
+				"referral": "Referral or Recommendation",
+				"event": "Event or Conference"
+			},
+			"privacyNote": "By submitting this application, you agree that Adapt may contact you about your project and the information provided.",
+			"submit": "Submit Application",
+			"submitting": "Submitting...",
+			"success": "Your application has been submitted successfully.",
+			"error": "We could not submit your application. Please try again."
+		},
+		"nextSteps": {
+			"title": "What Happens Next",
+			"description": "Once we receive your application, our team will review the information and get in touch to discuss your opportunity and the possible next steps.",
+			"steps": {
+				"review": {
+					"title": "Application Review",
+					"description": "We review your details, property information and project proposal to understand the opportunity and its suitability for Adapt."
+				},
+				"contact": {
+					"title": "A Conversation with Our Team",
+					"description": "We aim to contact you within 10 working days to discuss your application, clarify any details and learn more about your plans."
+				},
+				"next": {
+					"title": "Agreeing the Next Steps",
+					"description": "If there is a potential fit, we will discuss the appropriate way forward, which may include further information, a property assessment or a more detailed partnership discussion."
+				}
+			}
+		},
+		"importantNotice": {
+			"title": "Important Information",
+			"noticeTitle": "Submitting an application is not a franchise agreement.",
+			"description": "Submitting this form does not guarantee acceptance into the Adapt franchise network, constitute an offer of a franchise or create any contractual relationship between you and Adapt. Any potential partnership will be subject to further assessment, due diligence, formal discussions and the execution of the appropriate legal agreements.",
+			"link": "Read the Franchise & Investment Disclaimer"
+		}
+	},
 	"Reservations": {
 		"roomForm": {
 			"title": "Reserve Room",
