@@ -909,6 +909,53 @@
 			}
 		}
 	},
+	"Leadership": {
+		"hero": {
+			"title": "Our Leadership",
+			"description": "The people who lead Adapt."
+		},
+		"profiles": {
+			"title": "Leadership Profiles",
+			"description": "Meet the people guiding Adapt's vision, shaping its standards and leading its growth.",
+			"members": {
+				"leaderOne": {
+					"name": "Adaeze Okafor",
+					"title": "Group Chief Executive Officer",
+					"bio": "Adaeze provides strategic direction for Adapt and leads the organisation's long-term growth. She brings experience in business leadership, hospitality development and organisational strategy. Her focus is on building a resilient business and creating lasting value for partners and destinations."
+				},
+				"leaderTwo": {
+					"name": "Tunde Akinola",
+					"title": "Director of Operations",
+					"bio": "Tunde oversees operational performance and the standards that shape the Adapt resort experience. His work brings together property management, service delivery and team development. He is committed to building efficient operations and consistent hospitality standards across the portfolio."
+				},
+				"leaderThree": {
+					"name": "Chika Nwosu",
+					"title": "Director of Business Development",
+					"bio": "Chika leads partnership development and identifies opportunities for Adapt to expand into new destinations. She works with property owners, investors and institutional partners to develop sustainable business relationships. Her approach combines commercial insight with a strong understanding of local market opportunities."
+				},
+				"leaderFour": {
+					"name": "Emeka Eze",
+					"title": "Director of Finance",
+					"bio": "Emeka provides financial oversight and supports the organisation's commercial planning. He works across budgeting, financial controls and performance analysis to support sound business decisions. His focus is on financial discipline, transparency and sustainable growth."
+				},
+				"leaderFive": {
+					"name": "Folake Adeyemi",
+					"title": "Director of Human Resources",
+					"bio": "Folake leads people development and organisational culture across Adapt. She supports recruitment, employee engagement and the development of capable hospitality teams. Her work helps create an environment where people can grow and deliver their best."
+				},
+				"leaderSix": {
+					"name": "Ibrahim Musa",
+					"title": "Director of Projects and Development",
+					"bio": "Ibrahim oversees project development and the coordination of resort development activities. He works with technical teams and partners to translate development plans into functional hospitality properties. His priorities include project quality, delivery and operational readiness."
+				},
+				"leaderSeven": {
+					"name": "Nneka Williams",
+					"title": "Director of Marketing and Communications",
+					"bio": "Nneka leads brand positioning, marketing strategy and corporate communications for Adapt. She works to strengthen the brand's visibility and communicate its value to guests, partners and stakeholders. Her focus is on building meaningful connections and a consistent brand presence."
+				}
+			}
+		}
+	},
 	"Reservations": {
 		"roomForm": {
 			"title": "Reserve Room",

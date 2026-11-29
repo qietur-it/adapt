@@ -1,24 +1,18 @@
-'use client';
-
-import { useTranslations } from 'next-intl';
-
-import Wrapper from '@/components/website/Wrapper';
-import UnderConstruction from '@/components/website/UnderConstruction';
+import Reachout from '@/components/website/legals/Reachout';
+import LeadershipHero from '@/components/website/leadership/LeadershipHero';
+import LeadershipProfiles from '@/components/website/leadership/LeadershipProfiles';
 
 const LeadershipTeam = () => {
-	const t = useTranslations('Navigation');
-
 	return (
 		<div className=''>
-			<section className='min-h-[20svh] flex items-end'>
-				<Wrapper>
-					<h1 className='font-display text-5xl text-mangrove'>
-						{t('leadership-team')}
-					</h1>
-				</Wrapper>
-			</section>
-
-			<UnderConstruction />
+			<LeadershipHero />
+			<LeadershipProfiles />
+			<Reachout
+				title='Get in Touch'
+				// text='Start a Conversation with Our Government Partnerships Team'
+				position='left'
+				background='linen'
+			/>
 		</div>
 	);
 };
