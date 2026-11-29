@@ -1,25 +1,21 @@
-'use client';
-
-import { useTranslations } from 'next-intl';
-
-import Wrapper from '@/components/website/Wrapper';
-import UnderConstruction from '@/components/website/UnderConstruction';
-import Careers from '../downloads/page';
+import FranchiseMarketing from '@/components/website/support/FranchiseMarketing';
+import FranchiseSupportCTA from '@/components/website/support/FranchiseSupportCTA';
+import FranchiseOperations from '@/components/website/support/FranchiseOperations';
+import FranchiseSupportHero from '@/components/website/support/FranchiseSupportHero';
+import FranchiseBeforeOpening from '@/components/website/support/FranchiseBeforeOpening';
+import FranchiseBrandStandards from '@/components/website/support/FranchiseBrandStandards';
+import FranchiseQualityAssurance from '@/components/website/support/FranchiseQualityAssurance';
 
 const FranchiseSupport = () => {
-	const t = useTranslations('Navigation');
-
 	return (
 		<div className=''>
-			<section className='min-h-[20svh] flex items-end'>
-				<Wrapper>
-					<h1 className='font-display text-5xl text-mangrove'>
-						{t('franchise-support')}
-					</h1>
-				</Wrapper>
-			</section>
-
-			<UnderConstruction />
+			<FranchiseSupportHero />
+			<FranchiseBeforeOpening />
+			<FranchiseBrandStandards />
+			<FranchiseOperations />
+			<FranchiseMarketing />
+			<FranchiseQualityAssurance />
+			<FranchiseSupportCTA />
 		</div>
 	);
 };

@@ -9,14 +9,14 @@
 		"our-resorts": "Our Resorts",
 		"contact": "Contact",
 
-		"franchise-support": "Franchise Support & Standards",
+		"franchise-support": "Support & Standards",
 		"join-franchise": "Apply to Join",
 		"impact": "Sustainability & Community Impact",
 		"leadership-team": "Leadership Team",
 		"downloads": "Downloads",
 		"faqs": "FAQs",
 
-		"franchise-disclaimer": "Franchise Disclaimer",
+		"franchise-disclaimer": "Disclaimer",
 		"privacy-policy": "Privacy Policy",
 		"terms-of-use": "Terms of Use",
 		"cookie-policy": "Cookie Policy"
@@ -782,6 +782,78 @@
 		"status": "In Progress",
 		"coming-soon": "Something Extraordinary Is Coming",
 		"return-home": "Return to Homepage"
+	},
+	"FranchiseSupport": {
+		"hero": {
+			"title": "Support and Standards",
+			"description": "What every Adapt partner can expect, from the first meeting to years after opening."
+		},
+		"beforeOpening": {
+			"title": "Before You Open",
+			"description": "A successful resort begins long before its first guest arrives. Adapt works alongside partners to prepare the property, establish the right foundations and build a team ready to deliver the Adapt experience.",
+			"stages": [
+				{
+					"title": "Site and Market Review",
+					"description": "We assess the property's location, market opportunity, surrounding attractions and potential to operate as an Adapt resort."
+				},
+				{
+					"title": "Design Guidance",
+					"description": "We provide guidance on resort layouts, facilities, guest spaces and design decisions that align with the Adapt brand."
+				},
+				{
+					"title": "Planning Support",
+					"description": "We help coordinate the operational requirements, project priorities and preparations needed before opening."
+				},
+				{
+					"title": "Recruitment",
+					"description": "We support the development of a capable local team, helping identify the roles and people needed to run the resort."
+				},
+				{
+					"title": "Staff Preparation",
+					"description": "We prepare the team through practical guidance and pre-opening orientation so they understand the expected service and operating standards."
+				}
+			]
+		},
+		"brandStandards": {
+			"title": "The Adapt Standard",
+			"description": "Every Adapt resort is guided by a shared set of standards that shape how it looks, operates and welcomes guests. These principles create consistency across our portfolio while leaving room for the character of each destination.",
+			"principle": "One standard, locally expressed",
+			"items": {
+				"design": {
+					"title": "Design",
+					"description": "A recognisable design approach that brings together thoughtful spaces, comfort, functionality and the identity of each location."
+				},
+				"service": {
+					"title": "Service",
+					"description": "A consistent approach to hospitality, supported by professional conduct, attentive service and teams who understand the Adapt experience."
+				},
+				"facilities": {
+					"title": "Facilities",
+					"description": "Well-considered facilities and amenities that meet guest expectations while supporting efficient day-to-day resort operations."
+				},
+				"experience": {
+					"title": "Guest Experience",
+					"description": "A welcoming and dependable experience at every touchpoint, from arrival and accommodation to dining, activities and departure."
+				}
+			}
+		},
+		"operations": {
+			"title": "Running Your Resort",
+			"description": "Our support continues long after opening. Adapt provides operational systems, purchasing guidance, performance reporting and regular reviews to help partners manage their resorts effectively, maintain standards and make informed decisions."
+		},
+		"marketing": {
+			"title": "Marketing and Distribution",
+			"description": "Adapt helps partners strengthen their market presence through brand marketing, online listings, distribution support and sales guidance. We work to improve visibility and connect resorts with leisure travellers, groups and corporate customers."
+		},
+		"qualityAssurance": {
+			"title": "Quality Assurance",
+			"description": "Maintaining the Adapt standard is an ongoing commitment. Through regular quality checks, operational reviews and clear improvement processes, we help partners identify gaps, strengthen performance and deliver a dependable resort experience over time."
+		},
+		"cta": {
+			"title": "Ready to Talk?",
+			"description": "Take the next step towards becoming an Adapt partner. Tell us about your property or development plans and start a conversation with our team.",
+			"button": "Apply to Join Adapt"
+		}
 	},
 	"Reservations": {
 		"roomForm": {
