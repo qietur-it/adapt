@@ -1,24 +1,24 @@
-"use client"
-
-import { useTranslations } from "next-intl";
-
-import Wrapper from "@/components/website/Wrapper";
-import UnderConstruction from "@/components/website/UnderConstruction";
+import DownloadsHero from '@/components/website/downloads/DownloadsHero';
+import DownloadsProspectus from '@/components/website/downloads/DownloadsProspectus';
+import DownloadsGovernmentBrief from '@/components/website/downloads/DownloadsGovernmentBrief';
+import DownloadsApplicationChecklist from '@/components/website/downloads/DownloadsApplicationChecklist';
+import Reachout from '@/components/website/legals/Reachout';
 
 const Downloads = () => {
-  const t = useTranslations("Navigation");
-
-  return <div className="">
-    <section className="min-h-[20svh] flex items-end">
-      <Wrapper>
-        <h1 className="font-display text-5xl text-mangrove">
-          {t("downloads")}
-        </h1>
-      </Wrapper>
-    </section>
-
-    <UnderConstruction />
-  </div>
-}
+	return (
+		<div className=''>
+			<DownloadsHero />
+			<DownloadsProspectus />
+			<DownloadsGovernmentBrief />
+			<DownloadsApplicationChecklist />
+			<Reachout
+				title='Need Something Else?'
+				text='If you need any other documents or have any questions, please reach out to us and we will be happy to assist you.'
+				position='left'
+				background='linen'
+			/>
+		</div>
+	);
+};
 
 export default Downloads;

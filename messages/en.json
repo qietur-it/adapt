@@ -1065,6 +1065,118 @@
 			"link": "Read the Franchise & Investment Disclaimer"
 		}
 	},
+	"Downloads": {
+		"hero": {
+			"title": "Downloads",
+			"description": "Documents to help you assess an Adapt partnership."
+		},
+		"prospectus": {
+			"title": "Franchise Prospectus",
+			"description": "An overview of the Adapt franchise model, brand standards and the support available to our partners.",
+			"sideNote": "Understand the model. Explore the opportunity.",
+			"formTitle": "Request the Prospectus",
+			"formDescription": "Complete the short form below and we will send the franchise prospectus to your email address.",
+			"fields": {
+				"name": "Full Name",
+				"email": "Email Address",
+				"confirmEmail": "Confirm Email Address",
+				"phone": "Phone Number"
+			},
+			"placeholders": {
+				"name": "Enter your full name",
+				"email": "you@example.com",
+				"confirmEmail": "Enter your email again",
+				"phone": "Enter your phone number"
+			},
+			"privacyNote": "Your details will only be used to process your document request and communicate with you about Adapt.",
+			"submit": "Request Download",
+			"submitting": "Processing Request...",
+			"emailMismatch": "Your email addresses do not match. Please check and try again.",
+			"error": "We could not process your request. Please try again.",
+			"successTitle": "Your Prospectus Is on Its Way",
+			"successDescription": "Thank you for your interest in Adapt. Your request has been received, and the franchise prospectus will be sent to the email address you provided.",
+			"resourceLabel": "ADAPT / RESOURCE 01",
+			"requestButton": "Request Download",
+			"closeForm": "Close form",
+			"successLabel": "REQUEST RECEIVED",
+			"emailReminder": "Please check your inbox for the Franchise Prospectus. If it doesn't arrive, check your spam or junk folder."
+		},
+		"governmentBrief": {
+			"title": "Government Partnership Brief",
+			"description": "A briefing for public partners exploring how Adapt can work with governments to develop resorts, attract visitors and create lasting local economic value.",
+			"documentLabel": "PUBLIC PARTNERSHIP SERIES",
+			"documentType": "PARTNERSHIP BRIEF",
+			"resourceLabel": "ADAPT / RESOURCE 02",
+			"prompt": "Explore partnership models, shared benefits and governance arrangements.",
+			"requestButton": "Request Download",
+			"formTitle": "Request the Government Brief",
+			"formDescription": "Complete the short form and we will send the briefing document to your email address.",
+			"fields": {
+				"name": "Full Name",
+				"email": "Email Address",
+				"confirmEmail": "Confirm Email Address",
+				"phone": "Phone Number"
+			},
+			"placeholders": {
+				"name": "Enter your full name",
+				"email": "you@example.com",
+				"confirmEmail": "Enter your email again",
+				"phone": "Enter your phone number"
+			},
+			"privacyNote": "Your details will only be used to process your document request and communicate with you about Adapt.",
+			"submit": "Request Download",
+			"submitting": "Processing Request...",
+			"closeForm": "Close form",
+			"emailMismatch": "Your email addresses do not match. Please check and try again.",
+			"error": "We could not process your request. Please try again.",
+			"successLabel": "REQUEST RECEIVED",
+			"successTitle": "Your Briefing Is on Its Way",
+			"successDescription": "Thank you for your interest in working with Adapt. Your request has been received, and the Government Partnership Brief will be sent to the email address you provided.",
+			"emailReminder": "Please check your inbox for the Government Partnership Brief. If it doesn't arrive, check your spam or junk folder."
+		},
+		"applicationChecklist": {
+			"title": "Application Checklist",
+			"description": "A short checklist of information needed to apply. Use it to prepare the key details before beginning your Adapt application.",
+			"documentLabel": "ADAPT / PARTNER RESOURCES",
+			"documentNumber": "RESOURCE 03",
+			"documentTitle": "Your Application, Prepared.",
+			"documentDescription": "A practical guide to the information you should have available before submitting an application.",
+			"documentFooter": "ADAPT RESORTS / APPLICATION GUIDE",
+			"checklist": {
+				"itemOne": "Owner or organisation details",
+				"itemTwo": "Property location and site information",
+				"itemThree": "Project type and anticipated timeline",
+				"itemFour": "Overview of financial capacity"
+			},
+			"resourceLabel": "ADAPT / RESOURCE 03",
+			"prompt": "Prepare the essential details for your application and approach the next step with clarity.",
+			"requestButton": "Request Download",
+			"formTitle": "Get the Application Checklist",
+			"formDescription": "Complete the short form below and we will send the application checklist to your email address.",
+			"fields": {
+				"name": "Full Name",
+				"email": "Email Address",
+				"confirmEmail": "Confirm Email Address",
+				"phone": "Phone Number"
+			},
+			"placeholders": {
+				"name": "Enter your full name",
+				"email": "you@example.com",
+				"confirmEmail": "Enter your email again",
+				"phone": "Enter your phone number"
+			},
+			"privacyNote": "Your details will only be used to process your document request and communicate with you about Adapt.",
+			"submit": "Request Download",
+			"submitting": "Processing Request...",
+			"closeForm": "Close form",
+			"emailMismatch": "Your email addresses do not match. Please check and try again.",
+			"error": "We could not process your request. Please try again.",
+			"successLabel": "REQUEST RECEIVED",
+			"successTitle": "Your Checklist Is on Its Way",
+			"successDescription": "Thank you for your interest in Adapt. Your request has been received, and the application checklist will be sent to the email address you provided.",
+			"emailReminder": "Please check your inbox for the Application Checklist. If it doesn't arrive, check your spam or junk folder."
+		}
+	},
 	"Reservations": {
 		"roomForm": {
 			"title": "Reserve Room",
