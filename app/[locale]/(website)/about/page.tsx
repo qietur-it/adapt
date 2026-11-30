@@ -1,20 +1,29 @@
-"use client"
-
-import AboutAmenities from "@/components/website/about/AboutAmenities";
-import AboutHero from "@/components/website/about/AboutHero";
-import AboutReconnect from "@/components/website/about/AboutReconnect";
-import Reachout from "@/components/website/legals/Reachout";
+import Reachout from '@/components/website/legals/Reachout';
+import AboutHero from '@/components/website/about/AboutHero';
+import AboutStandFor from '@/components/website/about/AboutStandFor';
+import AboutMeetTeam from '@/components/website/about/AboutMeetTeam';
+import AboutHowWeWork from '@/components/website/about/AboutHowWeWork';
+import AboutReconnect from '@/components/website/about/AboutReconnect';
+// import AboutAmenities from '@/components/website/about/AboutAmenities';
 
 const About = () => {
-  return <div className="">
-    <AboutHero />
+	return (
+		<div className=''>
+			<AboutHero />
 
-    <AboutReconnect />
+			<AboutReconnect />
 
-    <AboutAmenities />
+			<AboutStandFor />
 
-    <Reachout position="left" />
-  </div>
-}
+			<AboutHowWeWork />
+
+			<AboutMeetTeam />
+
+			{/* <AboutAmenities /> */}
+
+			<Reachout title='Work With Us' position='left' />
+		</div>
+	);
+};
 
 export default About;
