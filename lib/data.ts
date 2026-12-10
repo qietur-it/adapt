@@ -1,7 +1,7 @@
 export const rooms = [
 	{
 		id: 'premium-deluxe',
-		image: '/room_1.png',
+		image: '/images/rooms/premium-deluxe.webp',
 		title: 'premium-deluxe',
 		description: 'premium-deluxe-description',
 		price: 'premium-deluxe-price',
@@ -20,11 +20,11 @@ export const rooms = [
 			'business-center',
 			'gym',
 		],
-		images: ['/room_1.png', '/room_image_1.png', '/room_image_2.png'],
+		images: ['/images/rooms/premium-deluxe.webp', '/images/rooms/gallery-bath.webp', '/images/rooms/gallery-lounge.webp'],
 	},
 	{
 		id: 'executive-suite',
-		image: '/room_2.png',
+		image: '/images/rooms/executive-suite.webp',
 		title: 'executive-suite',
 		description: 'executive-suite-description',
 		price: 'executive-suite-price',
@@ -43,11 +43,11 @@ export const rooms = [
 			'business-center',
 			'gym',
 		],
-		images: ['/room_2.png', '/room_image_1.png', '/room_image_2.png'],
+		images: ['/images/rooms/executive-suite.webp', '/images/rooms/gallery-bath.webp', '/images/rooms/gallery-lounge.webp'],
 	},
 	{
 		id: 'presidential-villa',
-		image: '/room_3.png',
+		image: '/images/rooms/presidential-villa.webp',
 		title: 'presidential-villa',
 		description: 'presidential-villa-description',
 		price: 'presidential-villa-price',
@@ -66,11 +66,11 @@ export const rooms = [
 			'business-center',
 			'gym',
 		],
-		images: ['/room_3.png', '/room_image_1.png', '/room_image_2.png'],
+		images: ['/images/rooms/presidential-villa.webp', '/images/rooms/gallery-bath.webp', '/images/rooms/gallery-lounge.webp'],
 	},
 	{
 		id: 'celebrity-suit',
-		image: '/room_4.png',
+		image: '/images/rooms/celebrity-suite.webp',
 		title: 'celebrity-suit',
 		description: 'celebrity-suit-description',
 		price: 'celebrity-suit-price',
@@ -89,7 +89,7 @@ export const rooms = [
 			'business-center',
 			'gym',
 		],
-		images: ['/room_4.png', '/room_image_1.png', '/room_image_2.png'],
+		images: ['/images/rooms/celebrity-suite.webp', '/images/rooms/gallery-bath.webp', '/images/rooms/gallery-lounge.webp'],
 	},
 ] as const;
 

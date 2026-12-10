@@ -12,7 +12,7 @@ const CookiePolicy = () => {
 		<div className=''>
 			<Highlight
 				title={cookie('page-title')}
-				image={"url('/wide_image_2.png')"}
+				image={"url('/images/legal/cookies.webp')"}
 				position='right'
 			/>
 

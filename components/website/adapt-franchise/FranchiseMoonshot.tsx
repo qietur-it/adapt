@@ -33,7 +33,7 @@ const FranchiseMoonshot = () => {
 				<div
 					className='absolute inset-0 bg-cover bg-center'
 					style={{
-						backgroundImage: "url('/404_bg.png')",
+						backgroundImage: "url('/images/franchise/moonshot.webp')",
 					}}
 				/>
 

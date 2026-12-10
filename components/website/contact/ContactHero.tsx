@@ -36,7 +36,7 @@ const ContactHero = () => {
 				}}
 				className='absolute inset-0 -z-20 bg-cover bg-center'
 				style={{
-					backgroundImage: "url('/404_bg.png')",
+					backgroundImage: "url('/images/contact/hero.webp')",
 				}}
 			/>
 

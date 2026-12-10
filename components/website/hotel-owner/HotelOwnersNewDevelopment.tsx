@@ -1,10 +1,14 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
+import Image from 'next/image';
 import { motion, useReducedMotion } from 'motion/react';
 
 import Wrapper from '../Wrapper';
 import { Link } from '@/i18n/navigation';
+import devBlueprint from '@/public/images/facility-owners/dev-blueprint.webp';
+import devBuild from '@/public/images/facility-owners/dev-build.webp';
+import devFinished from '@/public/images/facility-owners/dev-finished.webp';
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -66,219 +70,68 @@ const HotelOwnersNewDevelopment = () => {
 						</Link>
 					</motion.div>
 
-					{/* Architectural resort illustration */}
-					<motion.div
-						initial={{ opacity: 0, scale: reduceMotion ? 1 : 0.94 }}
-						whileInView={{ opacity: 1, scale: 1 }}
-						viewport={{ once: true, amount: 0.25 }}
-						transition={{ duration: 1, ease }}
-						className='relative flex min-h-[320px] items-center justify-center sm:min-h-[450px] lg:min-h-[500px]'
-					>
-						{/* Circular architectural guides */}
-						<div className='absolute h-[280px] w-[280px] rounded-full border border-primary/10 sm:h-[390px] sm:w-[390px]' />
-						<div className='absolute h-[220px] w-[220px] rounded-full border border-primary/10 sm:h-[310px] sm:w-[310px]' />
-
-						{/* Animated orbit */}
-						<motion.div
-							animate={reduceMotion ? undefined : { rotate: 360 }}
-							transition={{
-								duration: 60,
-								repeat: Infinity,
-								ease: 'linear',
-							}}
-							className='absolute h-[280px] w-[280px] sm:h-[390px] sm:w-[390px]'
-						>
-							<span className='absolute left-1/2 top-0 h-2 w-2 -translate-x-1/2 rounded-full bg-[#A88B67]' />
-							<span className='absolute bottom-[17%] right-[8%] h-2 w-2 rounded-full bg-primary/40' />
-						</motion.div>
-
-						{/* Resort building */}
-						<svg
-							viewBox='0 0 620 460'
-							fill='none'
-							xmlns='http://www.w3.org/2000/svg'
-							className='relative z-10 w-full max-w-[620px]'
+					{/* From plan to opening: layered photography */}
+					<div className='relative mx-auto aspect-[1.15/1] w-full max-w-[620px]'>
+						{/* Architectural guide */}
+						<div
 							aria-hidden='true'
-						>
-							<defs>
-								<linearGradient
-									id='resortBuilding'
-									x1='310'
-									y1='70'
-									x2='310'
-									y2='420'
-								>
-									<stop offset='0' stopColor='#B8A386' />
-									<stop offset='1' stopColor='#817158' />
-								</linearGradient>
-							</defs>
-
-							{/* Ground plane */}
-							<motion.path
-								d='M25 390H595'
-								stroke='#76664F'
-								strokeOpacity='0.4'
-								strokeWidth='1.5'
-								initial={{ pathLength: 0 }}
-								whileInView={{ pathLength: 1 }}
-								viewport={{ once: true }}
-								transition={{ duration: 1.4, ease }}
-							/>
-
-							{/* Rear resort wing */}
-							<motion.path
-								d='M365 155H530V390H365V155Z'
-								fill='#B8A386'
-								fillOpacity='0.2'
-								stroke='#76664F'
-								strokeWidth='1.5'
-								initial={{ pathLength: 0 }}
-								whileInView={{ pathLength: 1 }}
-								viewport={{ once: true }}
-								transition={{ duration: 1.5, delay: 0.2, ease }}
-							/>
-
-							{/* Main building */}
-							<motion.path
-								d='M90 190L280 65L470 190V390H90V190Z'
-								fill='url(#resortBuilding)'
-								fillOpacity='0.22'
-								stroke='#76664F'
-								strokeWidth='2'
-								strokeLinejoin='round'
-								initial={{ pathLength: 0 }}
-								whileInView={{ pathLength: 1 }}
-								viewport={{ once: true }}
-								transition={{
-									duration: 1.8,
-									delay: 0.15,
-									ease,
-								}}
-							/>
-
-							{/* Roof */}
-							<motion.path
-								d='M65 195L280 48L495 195'
-								stroke='#76664F'
-								strokeWidth='2.5'
-								strokeLinejoin='round'
-								initial={{ pathLength: 0 }}
-								whileInView={{ pathLength: 1 }}
-								viewport={{ once: true }}
-								transition={{ duration: 1.2, delay: 0.3, ease }}
-							/>
-
-							{/* Horizontal architectural lines */}
-							{[220, 295, 365].map((y) => (
-								<motion.path
-									key={y}
-									d={`M90 ${y}H470`}
-									stroke='#76664F'
-									strokeOpacity='0.35'
-									initial={{ pathLength: 0 }}
-									whileInView={{ pathLength: 1 }}
-									viewport={{ once: true }}
-									transition={{
-										duration: 1,
-										delay: 0.5,
-										ease,
-									}}
-								/>
-							))}
-
-							{/* Windows */}
-							{[0, 1, 2, 3].map((i) => (
-								<motion.rect
-									key={i}
-									x={120 + i * 85}
-									y='225'
-									width='48'
-									height='55'
-									fill='#A88B67'
-									fillOpacity='0.16'
-									stroke='#76664F'
-									strokeOpacity='0.65'
-									initial={{ opacity: 0, y: 12 }}
-									whileInView={{ opacity: 1, y: 0 }}
-									viewport={{ once: true }}
-									transition={{
-										duration: 0.8,
-										delay: 0.7 + i * 0.1,
-										ease,
-									}}
-								/>
-							))}
-
-							{/* Central entrance */}
-							<motion.path
-								d='M235 390V310C235 283 255 263 280 263C305 263 325 283 325 310V390'
-								fill='#76664F'
-								fillOpacity='0.18'
-								stroke='#76664F'
-								strokeOpacity='0.65'
-								initial={{ pathLength: 0 }}
-								whileInView={{ pathLength: 1 }}
-								viewport={{ once: true }}
-								transition={{ duration: 1.2, delay: 0.7, ease }}
-							/>
-
-							{/* Resort terrace */}
-							<motion.path
-								d='M70 195H490M80 205H480'
-								stroke='#76664F'
-								strokeOpacity='0.55'
-								strokeWidth='1.5'
-								initial={{ pathLength: 0 }}
-								whileInView={{ pathLength: 1 }}
-								viewport={{ once: true }}
-								transition={{ duration: 1.2, delay: 0.6, ease }}
-							/>
-
-							{/* Landscape */}
-							<path
-								d='M25 390C110 370 155 395 235 380C330 360 405 385 485 368C530 358 565 368 595 355V430H25V390Z'
-								fill='#8C9277'
-								fillOpacity='0.28'
-							/>
-
-							{/* Palm trees */}
-							<g
-								stroke='#6F765E'
-								strokeWidth='1.8'
-								strokeOpacity='0.7'
-							>
-								<path d='M535 390C535 345 532 315 520 286' />
-								<path d='M520 286C500 267 482 269 470 278C489 279 506 284 520 286Z' />
-								<path d='M520 286C532 260 551 250 568 255C550 265 534 277 520 286Z' />
-								<path d='M520 286C509 260 511 242 524 228C523 252 521 270 520 286Z' />
-								<path d='M520 286C542 280 560 285 571 297C550 293 535 289 520 286Z' />
-							</g>
-
-							<g
-								stroke='#6F765E'
-								strokeWidth='1.8'
-								strokeOpacity='0.65'
-							>
-								<path d='M68 390C68 357 70 335 80 312' />
-								<path d='M80 312C62 297 47 300 36 308C53 309 68 311 80 312Z' />
-								<path d='M80 312C91 289 108 281 124 286C106 296 92 305 80 312Z' />
-								<path d='M80 312C73 289 76 273 88 261C86 282 83 299 80 312Z' />
-							</g>
-						</svg>
-
-						{/* Small decorative points */}
-						<motion.span
-							animate={
-								reduceMotion ? undefined : { y: [0, -8, 0] }
-							}
-							transition={{
-								duration: 5,
-								repeat: Infinity,
-								ease: 'easeInOut',
-							}}
-							className='absolute right-[8%] top-[22%] h-2 w-2 rounded-full bg-[#A88B67]'
+							className='absolute inset-[8%] rounded-full border border-primary/10'
 						/>
-					</motion.div>
+
+						{/* 01 — Plan */}
+						<motion.figure
+							initial={{ opacity: 0, rotate: 0, y: reduceMotion ? 0 : 24 }}
+							whileInView={{ opacity: 1, rotate: -4, y: 0 }}
+							viewport={{ once: true, amount: 0.25 }}
+							transition={{ duration: 1, ease }}
+							className='absolute start-0 top-[4%] aspect-[4/3] w-[58%] overflow-hidden bg-linen shadow-[0_20px_45px_-20px_rgba(60,48,32,0.4)]'
+						>
+							<Image
+								src={devBlueprint}
+								alt=''
+								fill
+								placeholder='blur'
+								sizes='(min-width: 1024px) 340px, 58vw'
+								className='object-cover sepia-[0.45] saturate-[0.8]'
+							/>
+						</motion.figure>
+
+						{/* 02 — Build */}
+						<motion.figure
+							initial={{ opacity: 0, y: reduceMotion ? 0 : 32 }}
+							whileInView={{ opacity: 1, y: 0 }}
+							viewport={{ once: true, amount: 0.25 }}
+							transition={{ duration: 1, delay: 0.2, ease }}
+							className='absolute end-[4%] top-0 z-10 aspect-[3/4.2] w-[46%] overflow-hidden rounded-t-full border-[6px] border-shell shadow-[0_25px_50px_-20px_rgba(60,48,32,0.45)]'
+						>
+							<Image
+								src={devBuild}
+								alt=''
+								fill
+								placeholder='blur'
+								sizes='(min-width: 1024px) 290px, 46vw'
+								className='object-cover object-[30%_50%]'
+							/>
+						</motion.figure>
+
+						{/* 03 — Open */}
+						<motion.figure
+							initial={{ opacity: 0, y: reduceMotion ? 0 : 40 }}
+							whileInView={{ opacity: 1, y: 0 }}
+							viewport={{ once: true, amount: 0.25 }}
+							transition={{ duration: 1, delay: 0.4, ease }}
+							className='absolute bottom-0 start-[18%] z-20 aspect-[4/3] w-[52%] overflow-hidden border-[6px] border-shell shadow-[0_30px_60px_-20px_rgba(60,48,32,0.5)]'
+						>
+							<Image
+								src={devFinished}
+								alt=''
+								fill
+								placeholder='blur'
+								sizes='(min-width: 1024px) 320px, 52vw'
+								className='object-cover'
+							/>
+						</motion.figure>
+					</div>
 				</div>
 			</Wrapper>
 		</section>

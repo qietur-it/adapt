@@ -10,10 +10,10 @@ import { Link } from "@/i18n/navigation";
 const ease = [0.22, 1, 0.36, 1] as const;
 
 const images = [
-  "/about_amenities_1.png",
-  "/about_amenities_2.png",
-  "/about_amenities_3.png",
-  "/about_amenities_4.png",
+  "/images/about/amenity-pool.webp",
+  "/images/about/amenity-dining.webp",
+  "/images/about/amenity-spa.webp",
+  "/images/about/amenity-drinks.webp",
 ];
 
 const AboutAmenities = () => {
