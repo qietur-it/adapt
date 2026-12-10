@@ -17,10 +17,10 @@ const resorts = [
 	},
 	{
 		name: 'Adapt Woodland Resort',
-		location: 'Cross River, Nigeria',
+		location: 'Africa',
 		rooms: 36,
 		type: 'Conversion',
-		image: 'images/resorts/woodland-cross-river.webp',
+		image: 'images/resorts/woodland.webp',
 	},
 	{
 		name: 'Adapt Lakeside Escape',

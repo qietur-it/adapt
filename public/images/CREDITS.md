@@ -26,7 +26,7 @@ Downloaded via the Unsplash API and converted to WebP. Photos for /for-facility-
 | contact/hero.webp | Contact: hero | Ovinuchi Ejiohuo (@oviidaniel) | https://unsplash.com/photos/aerial-photography-of-houses-and-buildings-on-green-field-viewing-mountain-under-white-and-blue-sky-OxesnxkySD0 |
 | resorts/hero.webp | Our Resorts: hero | Erik Adair (@erik_ada) | https://unsplash.com/photos/the-sun-is-setting-over-a-body-of-water-Yj9Bu10oY9w |
 | resorts/coastal-lagos.webp | Our Resorts: Coastal Retreat | Jared Poledna (@metaphoricalparade) | https://unsplash.com/photos/selective-focus-photography-of-shoreline-OOOLSgre3RE |
-| resorts/woodland-cross-river.webp | Our Resorts: Woodland Resort | Ayoola Salako (@salakoay_ola) | https://unsplash.com/photos/water-falls-in-the-middle-of-the-forest-bAqih12-g9A |
+| resorts/woodland.webp | Our Resorts: Woodland Resort | Ayoola Salako (@salakoay_ola) | https://unsplash.com/photos/water-falls-in-the-middle-of-the-forest-bAqih12-g9A |
 | resorts/lakeside-ogun.webp | Our Resorts: Lakeside Escape | Ben Iwara (@1hundredimages) | https://unsplash.com/photos/dry-grass-overlooking-jos-plateau-lake-ffQcj63SvJE |
 | resorts/highland-plateau.webp | Our Resorts: Highland Lodge | Akinyemi Gbadamosi (@mhyk3y) | https://unsplash.com/photos/people-on-large-granite-boulders-h7sgMC2SPtA |
 | legal/disclaimer.webp | Franchise Disclaimer (default legal banner) | Bekky Bekks (@bekkybekks) | https://unsplash.com/photos/black-and-brown-stripe-textile-L3eyyowzX6w |
