@@ -16,7 +16,7 @@ type HighlightProps = {
 const Highlight = ({
   title = "New Page Heading",
   position = "top",
-  image = "url('/404_bg.png')"
+  image = "url('/images/legal/disclaimer.webp')"
 }: HighlightProps) => {
   const shouldReduceMotion = useReducedMotion();
 

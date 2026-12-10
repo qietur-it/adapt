@@ -67,7 +67,7 @@ const OurResortsHero = () => {
 								<div
 									className='absolute inset-0 bg-cover bg-center transition-transform duration-[1500ms] hover:scale-105'
 									style={{
-										backgroundImage: "url('/404_bg.png')",
+										backgroundImage: "url('/images/resorts/hero.webp')",
 									}}
 								/>
 							</div>

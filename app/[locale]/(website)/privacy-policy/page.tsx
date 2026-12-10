@@ -20,7 +20,7 @@ const PrivacyNotice = () => {
 		<div className=''>
 			<Highlight
 				title={privacy('title')}
-				image={"url('/wide_image_1.png')"}
+				image={"url('/images/legal/privacy.webp')"}
 				position='bottom'
 			/>
 

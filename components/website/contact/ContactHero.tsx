@@ -36,14 +36,14 @@ const ContactHero = () => {
 				}}
 				className='absolute inset-0 -z-20 bg-cover bg-center'
 				style={{
-					backgroundImage: "url('/404_bg.png')",
+					backgroundImage: "url('/images/contact/hero.webp')",
 				}}
 			/>
 
 			{/* Overlays */}
-			<div className='absolute inset-0 -z-10 bg-primary/75' />
+			<div className='absolute inset-0 -z-10 bg-primary/35' />
 
-			<div className='absolute inset-0 -z-10 bg-gradient-to-b from-primary/20 via-primary/45 to-primary/95' />
+			<div className='absolute inset-0 -z-10 bg-gradient-to-b from-primary/10 via-primary/25 to-primary/90' />
 
 			<Wrapper className='relative z-10 w-full pb-10 pt-36 sm:pb-14 sm:pt-40 lg:pb-16 lg:pt-44'>
 				{/* Heading */}

@@ -33,12 +33,12 @@ const HeroMoonshot = () => {
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: "url('/beach_3.png')",
+            backgroundImage: "url('/images/home/moonshot.webp')",
           }}
         />
 
         {/* Image shading */}
-        <div className="absolute inset-0 bg-primary/35" />
+        <div className="absolute inset-0 bg-primary/10" />
 
         {/* Desktop gradient - preserves content readability on the left */}
         {/*<div className="absolute inset-0 hidden bg-gradient-to-r from-shell/95 via-shell/65 to-transparent lg:block" />*/}

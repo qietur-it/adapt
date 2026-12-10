@@ -25,7 +25,7 @@ const FAQs = () => {
     };
 
   return <div className="">
-    <Highlight title={faq("page-title")} image={"url('/wide_image_3.png')"} position="right"/>
+    <Highlight title={faq("page-title")} image={"url('/images/legal/faqs.webp')"} position="right"/>
 
     <FAQScroll data={data} />
 

@@ -33,7 +33,7 @@ const HeroAbout = () => {
             <div
               className="absolute inset-0 bg-cover bg-center transition-transform duration-[1500ms] hover:scale-105"
               style={{
-                backgroundImage: "url('/beach_2.png')",
+                backgroundImage: "url('/images/home/about.webp')",
               }}
             />
 

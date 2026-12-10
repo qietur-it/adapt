@@ -16,7 +16,7 @@ import Wrapper from "../Wrapper";
 const rooms = [
   {
     id: "premium-deluxe",
-    image: "/room_1.png",
+    image: "/images/rooms/premium-deluxe.webp",
     title: "premium-deluxe",
     description: "premium-deluxe-description",
     price: "premium-deluxe-price",
@@ -25,7 +25,7 @@ const rooms = [
   },
   {
     id: "executive-suite",
-    image: "/room_2.png",
+    image: "/images/rooms/executive-suite.webp",
     title: "executive-suite",
     description: "executive-suite-description",
     price: "executive-suite-price",
@@ -34,7 +34,7 @@ const rooms = [
   },
   {
     id: "presidential-villa",
-    image: "/room_3.png",
+    image: "/images/rooms/presidential-villa.webp",
     title: "presidential-villa",
     description: "presidential-villa-description",
     price: "presidential-villa-price",
@@ -43,7 +43,7 @@ const rooms = [
   },
   {
     id: "celebrity-suit",
-    image: "/room_4.png",
+    image: "/images/rooms/celebrity-suite.webp",
     title: "celebrity-suit",
     description: "celebrity-suit-description",
     price: "celebrity-suit-price",

@@ -13,28 +13,28 @@ const resorts = [
 		location: 'Lagos, Nigeria',
 		rooms: 48,
 		type: 'New Build',
-		image: 'resort_1.png',
+		image: 'images/resorts/coastal-lagos.webp',
 	},
 	{
 		name: 'Adapt Woodland Resort',
-		location: 'Cross River, Nigeria',
+		location: 'Africa',
 		rooms: 36,
 		type: 'Conversion',
-		image: 'resort_2.png',
+		image: 'images/resorts/woodland.webp',
 	},
 	{
 		name: 'Adapt Lakeside Escape',
 		location: 'Ogun, Nigeria',
 		rooms: 52,
 		type: 'New Build',
-		image: 'resort_3.png',
+		image: 'images/resorts/lakeside-ogun.webp',
 	},
 	{
 		name: 'Adapt Highland Lodge',
 		location: 'Plateau, Nigeria',
 		rooms: 28,
 		type: 'Conversion',
-		image: 'resort_4.png',
+		image: 'images/resorts/highland-plateau.webp',
 	},
 ];
 

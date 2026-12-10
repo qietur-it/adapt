@@ -44,7 +44,7 @@ const AboutHero = () => {
           }}
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: "url('/wide_image_1.png')",
+            backgroundImage: "url('/images/about/hero.webp')",
           }}
         />
 

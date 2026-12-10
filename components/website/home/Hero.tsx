@@ -43,7 +43,7 @@ const Hero = () => {
 				<div
 					className='absolute inset-0 bg-cover bg-center'
 					style={{
-						backgroundImage: "url('/beach_1.png')",
+						backgroundImage: "url('/images/home/hero.webp')",
 					}}
 				/>
 

@@ -1,9 +1,13 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
+import Image from 'next/image';
 import { motion, useReducedMotion } from 'motion/react';
 
 import Wrapper from '../Wrapper';
+import convBefore from '@/public/images/facility-owners/conv-before.webp';
+import convAfter from '@/public/images/facility-owners/conv-after.webp';
+import convWorkers from '@/public/images/facility-owners/conv-workers.webp';
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -61,167 +65,82 @@ const HotelOwnersConversion = () => {
 
 				{/* Transformation visual */}
 				<div className='mt-14 grid gap-10 lg:mt-20 lg:grid-cols-[1.1fr_0.9fr] lg:items-center lg:gap-20'>
-					{/* Architectural visual */}
-					<motion.div
-						initial={{ opacity: 0, scale: reduceMotion ? 1 : 0.96 }}
-						whileInView={{ opacity: 1, scale: 1 }}
-						viewport={{ once: true, amount: 0.25 }}
-						transition={{ duration: 1, ease }}
-						className='relative min-h-[330px] overflow-hidden bg-[#DCD1BF] sm:min-h-[460px]'
-					>
-						{/* Subtle grid */}
-						<div
-							aria-hidden='true'
-							className='absolute inset-0 opacity-[0.12] [background-image:linear-gradient(to_right,#574632_1px,transparent_1px),linear-gradient(to_bottom,#574632_1px,transparent_1px)] [background-size:48px_48px]'
-						/>
-
-						{/* Sunlight */}
-						<div
-							aria-hidden='true'
-							className='absolute -right-10 -top-16 h-64 w-64 rounded-full bg-[#F4EBDD]/70 blur-3xl'
-						/>
-
-						{/* Before and after architecture */}
-						<div className='absolute inset-x-5 bottom-0 top-12 flex items-end justify-center sm:inset-x-10'>
-							{/* Existing property */}
-							<div className='absolute bottom-0 left-0 z-10 w-[52%]'>
-								<span className='mb-3 inline-block text-[9px] font-semibold uppercase tracking-[0.2em] text-primary/50'>
-									{t('visual.existingLabel')}
-								</span>
-
-								<svg
-									viewBox='0 0 300 290'
-									className='h-auto w-full'
-									fill='none'
-									xmlns='http://www.w3.org/2000/svg'
-								>
-									<path
-										d='M18 115L145 36L275 115V290H18V115Z'
-										fill='#A99B85'
-										stroke='#76664F'
-										strokeWidth='2'
-									/>
-									<path
-										d='M0 116L145 25L292 116'
-										stroke='#76664F'
-										strokeWidth='5'
-										strokeLinejoin='round'
-									/>
-									<path
-										d='M50 143H105V207H50V143Z'
-										fill='#E9E0D1'
-										fillOpacity='0.6'
-										stroke='#76664F'
-									/>
-									<path
-										d='M180 143H235V207H180V143Z'
-										fill='#E9E0D1'
-										fillOpacity='0.6'
-										stroke='#76664F'
-									/>
-									<path
-										d='M118 290V190H172V290'
-										fill='#76664F'
-										fillOpacity='0.35'
-										stroke='#76664F'
-									/>
-									<path
-										d='M18 225H275'
-										stroke='#76664F'
-										strokeOpacity='0.4'
-									/>
-								</svg>
-							</div>
-
-							{/* Adapt property */}
-							<motion.div
-								initial={{
-									opacity: 0,
-									y: reduceMotion ? 0 : 25,
-								}}
-								whileInView={{ opacity: 1, y: 0 }}
-								viewport={{ once: true }}
-								transition={{ duration: 1, delay: 0.25, ease }}
-								className='absolute bottom-0 right-0 z-20 w-[57%]'
-							>
-								<span className='mb-3 inline-block text-[9px] font-semibold uppercase tracking-[0.2em] text-primary/65'>
-									{t('visual.adaptLabel')}
-								</span>
-
-								<svg
-									viewBox='0 0 340 340'
-									className='h-auto w-full drop-shadow-xl'
-									fill='none'
-									xmlns='http://www.w3.org/2000/svg'
-								>
-									<path
-										d='M18 120L170 22L322 120V340H18V120Z'
-										fill='#766B57'
-										stroke='#514738'
-										strokeWidth='2'
-									/>
-									<path
-										d='M0 120L170 8L340 120'
-										stroke='#514738'
-										strokeWidth='6'
-										strokeLinejoin='round'
-									/>
-									<path
-										d='M42 145H105V220H42V145Z'
-										fill='#E9E0D1'
-										fillOpacity='0.85'
-									/>
-									<path
-										d='M130 145H210V340H130V145Z'
-										fill='#514738'
-									/>
-									<path
-										d='M234 145H297V220H234V145Z'
-										fill='#E9E0D1'
-										fillOpacity='0.85'
-									/>
-									<path
-										d='M42 145H105M234 145H297'
-										stroke='#514738'
-										strokeWidth='3'
-									/>
-									<path
-										d='M170 145V340'
-										stroke='#E9E0D1'
-										strokeOpacity='0.2'
-									/>
-									<path
-										d='M18 235H322'
-										stroke='#E9E0D1'
-										strokeOpacity='0.3'
-									/>
-									<path
-										d='M0 340H340'
-										stroke='#514738'
-										strokeWidth='4'
-									/>
-								</svg>
-							</motion.div>
-						</div>
-
-						{/* Transformation arrow */}
+					{/* Before and after photography */}
+					<div className='group relative aspect-[1/1.04] w-full'>
+						{/* Existing property: muted, regains colour on hover */}
 						<motion.div
-							initial={{ opacity: 0, scale: 0.7 }}
-							whileInView={{ opacity: 1, scale: 1 }}
-							viewport={{ once: true }}
-							transition={{ duration: 0.7, delay: 0.45, ease }}
-							className='absolute left-1/2 top-[42%] z-30 flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-primary/15 bg-linen text-xl shadow-lg sm:h-14 sm:w-14'
+							initial={{ opacity: 0, x: reduceMotion ? 0 : -24 }}
+							whileInView={{ opacity: 1, x: 0 }}
+							viewport={{ once: true, amount: 0.25 }}
+							transition={{ duration: 1, ease }}
+							className='absolute start-0 top-0 aspect-[4/5] w-[56%] overflow-hidden'
 						>
-							<span>↗</span>
+							<Image
+								src={convBefore}
+								alt=''
+								fill
+								placeholder='blur'
+								sizes='(min-width: 1024px) 30vw, 56vw'
+								className='object-cover grayscale-[0.85] sepia-[0.35] transition-[filter,transform] duration-1000 group-hover:scale-[1.03] group-hover:grayscale-0 group-hover:sepia-0'
+							/>
+
+							<span className='absolute start-3 top-3 bg-linen/90 px-3 py-2 text-[9px] font-semibold uppercase tracking-[0.2em] text-primary/70 sm:start-4 sm:top-4'>
+								{t('visual.existingLabel')}
+							</span>
 						</motion.div>
 
-						{/* Bottom visual label */}
-						<div className='absolute bottom-4 left-4 z-30 sm:bottom-6 sm:left-6'>
-							<span className='bg-linen/90 px-3 py-2 text-[9px] font-semibold uppercase tracking-[0.18em] text-primary'>
-								{t('visual.caption')}
+						{/* The Adapt resort */}
+						<motion.div
+							initial={{ opacity: 0, y: reduceMotion ? 0 : 32 }}
+							whileInView={{ opacity: 1, y: 0 }}
+							viewport={{ once: true, amount: 0.25 }}
+							transition={{ duration: 1, delay: 0.2, ease }}
+							className='absolute bottom-0 end-0 aspect-[4/5] w-[62%] overflow-hidden border-[6px] border-linen shadow-[0_30px_60px_-20px_rgba(60,48,32,0.45)]'
+						>
+							<Image
+								src={convAfter}
+								alt=''
+								fill
+								placeholder='blur'
+								sizes='(min-width: 1024px) 34vw, 62vw'
+								className='object-cover transition-transform duration-1000 group-hover:scale-[1.04]'
+							/>
+
+							<span className='absolute end-3 top-3 bg-primary px-3 py-2 text-[9px] font-semibold uppercase tracking-[0.2em] text-shell sm:end-4 sm:top-4'>
+								{t('visual.adaptLabel')}
 							</span>
-						</div>
-					</motion.div>
+						</motion.div>
+
+						{/* The transformation in progress */}
+						<motion.div
+							initial={{ opacity: 0, scale: reduceMotion ? 1 : 0.7 }}
+							whileInView={{ opacity: 1, scale: 1 }}
+							viewport={{ once: true }}
+							transition={{ duration: 0.8, delay: 0.5, ease }}
+							className='absolute start-[38%] top-[67%] z-10 -translate-x-1/2 -translate-y-1/2 rtl:translate-x-1/2'
+						>
+							<div className='relative h-24 w-24 overflow-hidden rounded-full border-4 border-linen shadow-xl sm:h-32 sm:w-32'>
+								<Image
+									src={convWorkers}
+									alt=''
+									fill
+									placeholder='blur'
+									sizes='256px'
+									className='origin-[42%_40%] scale-[1.9] object-cover'
+								/>
+							</div>
+
+							<span className='absolute -bottom-1 -end-1 flex h-9 w-9 items-center justify-center rounded-full bg-primary text-base text-shell shadow-lg rtl:-scale-x-100 sm:h-11 sm:w-11'>
+								↗
+							</span>
+						</motion.div>
+
+						{/* Caption */}
+						<p className='absolute bottom-0 start-0 max-w-[30%] text-[9px] font-semibold uppercase leading-5 tracking-[0.18em] text-primary/60'>
+							<span className='mb-3 block h-px w-8 bg-primary/40' />
+							{t('visual.caption')}
+						</p>
+					</div>
 
 					{/* Conversion narrative */}
 					<div className='relative'>

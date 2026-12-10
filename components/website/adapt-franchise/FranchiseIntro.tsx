@@ -37,7 +37,7 @@ const FranchiseIntro = () => {
 						<div
 							className='absolute inset-0 bg-cover bg-center transition-transform duration-1000 ease-out hover:scale-105'
 							style={{
-								backgroundImage: "url('/beach_3.png')",
+								backgroundImage: "url('/images/franchise/intro.webp')",
 							}}
 						/>
 					</motion.div>

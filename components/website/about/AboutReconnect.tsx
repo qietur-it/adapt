@@ -171,7 +171,7 @@ const AboutReconnect = () => {
 									className='h-full w-full bg-cover bg-center'
 									style={{
 										backgroundImage:
-											"url('/about_image_1.png')",
+											"url('/images/about/reconnect-1.webp')",
 									}}
 								/>
 							</motion.div>
@@ -211,7 +211,7 @@ const AboutReconnect = () => {
 									className='h-full w-full bg-cover bg-center'
 									style={{
 										backgroundImage:
-											"url('/about_image_2.png')",
+											"url('/images/about/reconnect-2.webp')",
 									}}
 								/>
 							</motion.div>
